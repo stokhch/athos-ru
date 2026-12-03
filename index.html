@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Россия и Святая Гора Афон: тысяча лет духовных связей</title>
+<meta name="description" content="История связей России и Афона с XI века до наших дней: русские монастыри на Святой Горе, царская семья, паломничество, сбор милостыни, обмен святынями, совместные богослужения, документы и источники.">
+<meta property="og:title" content="Россия и Святая Гора Афон: тысяча лет духовных связей"><meta property="og:description" content="История связей России и Афона с XI века до наших дней: русские монастыри на Святой Горе, царская семья, паломничество, сбор милостыни, обмен святынями, совместные богослужения, документы и источники."><meta property="og:image" content="hero.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Noto+Serif:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f3ead6,#17110c);--ink:light-dark(#2b1f14,#ece3d2);--mute:light-dark(#6a5843,#b8a88f);
+--deep:#4a1518;--deep2:#62201f;--gold:light-dark(#8f6213,#d9aa4b);
+--line:light-dark(#dccba5,#3a2c1f);--card:light-dark(#ebdfc3,#211810);--paper:light-dark(#fbf5e7,#1d150e)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Noto Serif",Georgia,serif;overflow-x:clip}
+a{color:var(--gold);text-underline-offset:2px}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+h1,h2,h3,h4{font-family:Alegreya,"Noto Serif",serif;line-height:1.12;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.6vw,40px);margin:0 0 26px;padding-top:8px}
+h2::after{content:"";display:block;width:min(240px,60%);height:14px;margin-top:12px;
+ background:linear-gradient(var(--gold),var(--gold)) left 50%/calc(50% - 12px) 1px no-repeat,
+ linear-gradient(var(--gold),var(--gold)) right 50%/calc(50% - 12px) 1px no-repeat,
+ conic-gradient(from 45deg at 50% 50%,var(--gold) 0 25%,transparent 0 50%,var(--gold) 0 75%,transparent 0) center/9px 9px no-repeat;opacity:.85}
+.pg-sub > h3:first-of-type::after{content:"";display:block;width:90px;height:1px;background:var(--gold);margin-top:14px;opacity:.7}
+h3{font-size:24px;margin:36px 0 12px}
+h4{font-size:19px;margin:24px 0 8px;color:var(--gold)}
+p{margin:0 0 14px;max-width:72ch}
+/* hero */
+.hero{position:relative;background:var(--deep);color:#fff}
+.hero img{display:block;width:100%;height:clamp(260px,46vw,560px);object-fit:cover;object-position:50% 55%}
+.hero .cap{position:absolute;inset:auto 0 0 0;padding:clamp(18px,3vw,40px) max(4vw,16px);background:linear-gradient(transparent,#2a0b0ce6 55%)}
+.hero .cap::before{content:"☦";display:block;color:#d9a845;font-size:22px;line-height:1;margin-bottom:10px}
+.hero{border-bottom:3px double #d9a845}
+.hero h1{font-size:clamp(26px,3.6vw,46px);color:#fff;max-width:30ch}
+.hero .sub{font-size:clamp(15px,1.6vw,18px);color:#e3e7df;margin:10px 0 0;max-width:70ch}
+.hero .loc{font-size:14px;color:#c9d2cb;margin:6px 0 0}
+.langs{position:absolute;top:14px;right:max(4vw,16px);display:flex;gap:6px;flex-wrap:wrap}
+.langs a{font:600 14.5px "Noto Serif",serif;min-height:40px;padding:0 14px;display:flex;align-items:center;border-radius:20px;border:1px solid #ffffffa0;background:#2a0b0cb3;color:#fff;text-decoration:none}
+.langs a[aria-current]{background:#d9a845;border-color:#d9a845;color:#2a0b0c}
+/* layout */
+.layout{display:grid;grid-template-columns:290px minmax(0,1fr);gap:clamp(24px,4vw,56px);max-width:1280px;margin:0 auto;padding:clamp(24px,3vw,44px) max(4vw,16px)}
+nav.side{position:sticky;top:0;align-self:start;max-height:100vh;overflow-y:auto;padding:20px 0 30px;font-size:14.5px;line-height:1.35;scrollbar-width:thin}
+nav.side summary{font:700 18px Alegreya,serif;color:var(--gold);cursor:pointer;list-style:none;margin-bottom:10px}
+nav.side summary::-webkit-details-marker{display:none}
+nav.side summary::after{content:" ▾"}nav.side details[open] summary::after{content:""}
+nav.side ol{list-style:none;margin:0;padding:0}
+nav.side > details > ol > li{border-top:1px solid var(--line);padding:8px 0}
+nav.side a{color:var(--ink);text-decoration:none;display:block;padding:3px 0}
+nav.side a:hover,nav.side a.on{color:var(--gold)}
+nav.side > details > ol > li > a{font:700 16px Alegreya,serif}
+nav.side ol ol{padding-left:12px;margin-top:2px}
+nav.side ol ol a{color:var(--mute);font-size:13.5px}
+nav.side ol ol a.on{color:var(--gold)}
+main section{border-bottom:1px solid var(--line);padding-bottom:30px;margin-bottom:34px}
+/* paged reading: one rubric at a time (only when JS runs) */
+html.paged main section{border:0;padding:0;margin:0}
+html.paged main [data-pg].cur{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:clamp(20px,3.4vw,44px);box-shadow:0 1px 0 var(--line),0 12px 30px -24px #5a3a10}
+html.paged [data-pg]:not(.cur){display:none}
+html.paged section:not(:has(.cur)):not(.cur){display:none}
+html.paged nav.side ol ol{display:none}
+html.paged nav.side li.open > ol{display:block}
+.crumb{font-size:14px;margin:0 0 6px}.crumb a{text-decoration:none}
+.pg-sub > h3:first-of-type{font-size:clamp(26px,3.2vw,34px);margin-top:0}
+.pager{display:none}
+html.paged .pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:40px 0 10px;padding-top:20px;border-top:1px solid var(--line)}
+.pager a{display:block;border:1px solid var(--line);border-radius:8px;padding:12px 16px;text-decoration:none;color:var(--ink);font-size:15px;line-height:1.35}
+.pager a{background:var(--paper)}.pager a:hover{border-color:var(--gold)}
+.pager small{display:block;color:var(--gold);font-size:13px;margin-bottom:3px}
+.pager .nx{grid-column:2;text-align:right}
+.pager-top{display:none}
+html.paged .pager-top{display:flex;justify-content:space-between;gap:10px;font-size:14px;margin:0 0 14px;color:var(--mute)}
+.pager-top a{text-decoration:none}
+/* blocks */
+.note{background:var(--card);border-radius:6px;padding:14px 18px;font-size:15px;margin:18px 0;max-width:72ch}
+.note b{color:var(--gold)}
+.src{font-size:14px;color:var(--mute);border-left:2px solid var(--gold);padding:4px 0 4px 16px;margin:30px 0 0;max-width:80ch}
+.src h4{font:600 15px "Noto Serif",serif;color:var(--ink);margin:0 0 6px}
+.src .lang-note{font-style:italic;margin:0 0 8px}
+.src ol{margin:0;padding-left:20px}.src li{margin-bottom:5px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0 18px;max-width:80ch}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mute)}
+td.y{white-space:nowrap;color:var(--gold);font-family:Alegreya,serif;font-weight:700}
+.timeline{list-style:none;padding:0;margin:14px 0 24px;max-width:72ch}
+.timeline li{display:grid;grid-template-columns:100px minmax(0,1fr);gap:14px;padding:7px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.timeline .y{font-family:Alegreya,serif;font-weight:700;color:var(--gold);font-size:18px;white-space:nowrap}
+ul.list{max-width:72ch;padding-left:20px}ul.list li{margin-bottom:10px}
+.minitoc{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 8px}
+.minitoc a{border:1px solid var(--line);border-radius:16px;padding:3px 11px;font-size:14px;text-decoration:none;color:var(--ink)}
+.minitoc a:hover{border-color:var(--gold);color:var(--gold)}
+blockquote{position:relative;margin:16px 0;padding:14px 20px 14px 44px;background:var(--card);border-left:3px solid var(--gold);font-style:italic;max-width:72ch;font-size:15.5px}
+blockquote::before{content:"«";position:absolute;left:12px;top:4px;font:700 34px Alegreya,serif;color:var(--gold);font-style:normal}
+.gal,.contact{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin:14px 0 22px}
+.gal a{display:block;background:var(--card);border-radius:8px;padding:16px;text-decoration:none;color:var(--ink);border:1px solid var(--line)}
+.gal a:hover{border-color:var(--gold)}
+.gal b{display:block;font-family:Alegreya,serif;font-size:18px;margin-bottom:4px;color:var(--gold)}
+.gal span{font-size:14px;color:var(--mute)}
+.contact div{background:var(--card);border-radius:8px;padding:16px;font-size:15px}
+.contact b{font-family:Alegreya,serif;font-size:19px;display:block;margin-bottom:6px}
+figure.ph{margin:14px 0}figure.ph img{width:100%;height:auto;border-radius:6px;display:block}
+figure.ph figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+.ph-empty{border:1px dashed var(--line);border-radius:8px;padding:28px;text-align:center;color:var(--mute);font-style:italic;margin:12px 0}
+.nowrap{white-space:nowrap}
+/* form */
+form.fb{display:grid;gap:12px;max-width:620px;margin-top:10px}
+form.fb label{display:grid;gap:4px;font-size:14.5px;color:var(--mute)}
+form.fb input,form.fb textarea{font:16px "Noto Serif",serif;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+form.fb textarea{min-height:150px;resize:vertical}
+form.fb button{justify-self:start;font:600 15px "Noto Serif",serif;min-height:44px;padding:0 24px;border-radius:22px;border:0;background:var(--deep);color:#fff;cursor:pointer}
+form.fb button:hover{background:var(--deep2)}
+.fb-status{font-size:14.5px;color:var(--gold);min-height:1.4em}
+.hp{position:absolute;left:-9999px}
+footer{border-top:3px double #d9a845;text-align:center;background:var(--deep);color:#cfd6d0;font-size:14px;padding:26px max(4vw,16px)}
+footer p{max-width:none;margin:0 0 6px}
+footer::before{content:"✠";display:block;color:#d9a845;font-size:20px;margin-bottom:8px}footer a{color:#e7c26f}
+@media(max-width:960px){
+ .layout{grid-template-columns:minmax(0,1fr)}
+ nav.side{position:static;max-height:none;padding:0;border:1px solid var(--line);border-radius:8px;padding:12px 16px}
+ nav.side summary{margin:0}nav.side details[open] summary{margin-bottom:10px}
+}
+@media(max-width:600px){
+ .timeline li{grid-template-columns:74px minmax(0,1fr)}
+ .hero{display:flex;flex-direction:column}.langs{position:static;order:-1;padding:10px 16px;background:var(--deep)}.hero .cap{position:static;background:var(--deep)}.hero img{height:200px}
+ .pager a{padding:10px 12px;font-size:14px}
+ html.paged main [data-pg].cur{padding:18px 16px;border-radius:8px}
+ .stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}
+}
+
+body{background-image:radial-gradient(ellipse at top,light-dark(#fbf4e3,#1f1710),transparent 70%)}
+.lead{font-size:18px;max-width:70ch}
+.doc{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:6px;padding:14px 18px;margin:16px 0;max-width:78ch}
+.doc .dh{font:700 17px Alegreya,serif;color:var(--deep);display:block;margin-bottom:4px}
+@media (prefers-color-scheme:dark){.doc .dh{color:var(--gold)}}
+.doc .meta{font-size:13.5px;color:var(--mute);display:block;margin-top:6px}
+.k{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin:18px 0 26px;max-width:80ch}
+.k div{background:var(--card);border-radius:8px;padding:12px 14px;border:1px solid var(--line)}
+.k b{display:block;font:700 26px Alegreya,serif;color:var(--gold);line-height:1.1}
+.k span{font-size:13.5px;color:var(--mute)}
+.search{margin:0 0 14px}
+.search input{width:100%;font:15px "Noto Serif",serif;padding:9px 12px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink)}
+.hits{list-style:none;padding:0;margin:8px 0 0;font-size:14px}
+.hits li{border-bottom:1px solid var(--line);padding:6px 0}.hits a{color:var(--ink);text-decoration:none}.hits a b{color:var(--gold);font-weight:600}
+.hits small{display:block;color:var(--mute)}
+.ornament{text-align:center;color:var(--gold);letter-spacing:10px;margin:26px 0;font-size:15px}
+</style>
+</head>
+<body>
+<header class="hero">
+<img src="hero.jpg" width="1600" height="695" alt="Русский Свято-Пантелеимонов монастырь на Афоне" fetchpriority="high">
+<div class="cap"><h1>Россия и Святая Гора Афон</h1><p class="sub">Тысяча лет духовных связей: русские обители и иноки, государи и паломники, милостыня и дары, общие святыни и молитва</p><p class="loc">Исторически-информационный сайт · документы и источники</p></div>
+</header>
+<div class="layout">
+<nav class="side" aria-label="Разделы"><details><summary>Содержание</summary><div class="search"><input type="search" placeholder="Поиск по сайту…" aria-label="Поиск по сайту"><ul class="hits"></ul></div><ol><li><a href="#s1">О сайте</a></li><li><a href="#s2">Хронология</a></li><li><a href="#s3">Древняя Русь и Афон</a><ol><li><a href="#s3-1016">Акт 1016 года</a></li><li><a href="#s3-xylourgou">Монастырь Ксилургу</a></li><li><a href="#s3-anthony">Преподобный Антоний Печерский</a></li><li><a href="#s3-1169">Передача монастыря святого Пантелеимона, 1169</a></li><li><a href="#s3-sava">Святой Савва Сербский в Русике</a></li><li><a href="#s3-13c">XIII век: латиняне и Галицкая Русь</a></li></ol></li><li><a href="#s4">Книжность и исихазм</a><ol><li><a href="#s4-books">Переписчики и переводчики</a></li><li><a href="#s4-people">Люди Святой Горы на Руси</a></li><li><a href="#s4-hesychasm">Исихазм и «Добротолюбие»</a></li></ol></li><li><a href="#s5">Московское царство и Афон</a><ol><li><a href="#s5-maxim">Максим Грек</a></li><li><a href="#s5-ivan">Иван IV и Хиландар</a></li><li><a href="#s5-feodor">Царь Феодор Иоаннович</a></li><li><a href="#s5-alexis">Царь Алексей Михайлович</a></li></ol></li><li><a href="#s6">Царская семья и Афон</a><ol><li><a href="#s6-tsars">Цари-ктиторы XVI–XVIII веков</a></li><li><a href="#s6-1867">Великий князь Алексей Александрович, 1867</a></li><li><a href="#s6-alexander3">Император Александр III и его семья</a></li><li><a href="#s6-nicholas2">Император Николай II</a></li></ol></li><li><a href="#s7">Русские обители на Святой Горе</a><ol><li><a href="#s7-panteleimon">Свято-Пантелеимонов монастырь (Русик)</a></li><li><a href="#s7-old">Старый Руссик и Ксилургу</a></li><li><a href="#s7-andrew">Андреевский скит (Серай)</a></li><li><a href="#s7-elijah">Ильинский скит</a></li></ol></li><li><a href="#s8">Русские паломники на Афоне</a><ol><li><a href="#s8-medieval">Средневековые паломники</a></li><li><a href="#s8-barsky">Василий Григорович-Барский</a></li><li><a href="#s8-19c">XIX век: учёные и писатели</a></li><li><a href="#s8-today">Паломники сегодня</a></li></ol></li><li><a href="#s9">Афонские иноки в России</a><ol><li><a href="#s9-teachers">Учители и книжники</a></li><li><a href="#s9-delegations">Посольства за милостыней</a></li><li><a href="#s9-podvorya">Афонские подворья в России</a></li><li><a href="#s9-newathos">Новый Афон</a></li></ol></li><li><a href="#s10">Милостыня и пожертвования</a><ol><li><a href="#s10-gramoty">Жалованные грамоты: сроки приезда</a></li><li><a href="#s10-sums">Суммы и дары</a></li><li><a href="#s10-19c">XIX–XX века: всенародная помощь</a></li></ol></li><li><a href="#s11">Обмен дарами и святынями</a><ol><li><a href="#s11-icons">Иконы с Афона</a></li><li><a href="#s11-relics">Святыни и рукописи</a></li><li><a href="#s11-russia">Дары из России</a></li><li><a href="#s11-modern">Святыни Афона в современной России</a></li></ol></li><li><a href="#s12">Совместные богослужения и визиты</a><ol><li><a href="#s12-1900">Освящение собора Андреевского скита, 1900</a></li><li><a href="#s12-1972">Патриарх Пимен на Афоне, 1972</a></li><li><a href="#s12-2013">Патриарх Кирилл на Афоне, 2013</a></li><li><a href="#s12-2016">Тысячелетие, 28 мая 2016</a></li><li><a href="#s12-moscow">Празднование в Москве, 2016</a></li></ol></li><li><a href="#s13">Испытания XX века</a><ol><li><a href="#s13-1912">Переход Афона к Греции, 1912–1913</a></li><li><a href="#s13-imiaslavie">Имяславская смута, 1913</a></li><li><a href="#s13-soviet">Оторванные от России</a></li><li><a href="#s13-silouan">Преподобный Силуан Афонский</a></li></ol></li><li><a href="#s14">Современность</a><ol><li><a href="#s14-revival">Возрождение Пантелеимонова монастыря</a></li><li><a href="#s14-relics">Святыни в пути</a></li><li><a href="#s14-today">Афон и Россия сегодня</a></li></ol></li><li><a href="#s15">Документы</a><ol><li><a href="#s15-byz">Византийские акты XI–XIV веков</a></li><li><a href="#s15-moscow">Московские грамоты XVI–XVII веков</a></li><li><a href="#s15-modern">Документы XIX–XX веков</a></li></ol></li><li><a href="#s16">Источники и литература</a></li></ol></details></nav>
+<main data-prev="Назад" data-next="Далее">
+<section id="s1" data-pg="s1">
+<h2>О сайте</h2>
+<p class="lead">Связи Руси и России со Святой Горой Афон насчитывают больше тысячи лет. Первый документ с подписью русского игумена на Афоне датирован 1016 годом. С тех пор на Святую Гору шли русские иноки и паломники, с Афона на Русь приходили монахи, книги, иконы и святыни, а русские государи брали афонские обители под своё покровительство.</p>
+<div class="k">
+<div><b>1016</b><span>акт с подписью Герасима, игумена обители «Роса»</span></div>
+<div><b>1169</b><span>русская братия получает монастырь св. Пантелеимона</span></div>
+<div><b>1648</b><span>список Иверской иконы встречают в Москве</span></div>
+<div><b>1867</b><span>первый камень собора Андреевского скита кладёт великий князь</span></div>
+<div><b>&gt;2000</b><span>иноков в Пантелеимоновом монастыре к 1913 году</span></div>
+<div><b>2016</b><span>тысячелетие русского монашества на Святой Горе</span></div>
+</div>
+<p>Сайт рассказывает об этой истории по темам: русские обители на Афоне, царская семья, паломники, афонские иноки в России, сбор милостыни, обмен дарами и святынями, совместные богослужения, испытания XX века и современность. Отдельный раздел собирает главные документы с указанием архивов и изданий.</p>
+<h4>Как пользоваться сайтом</h4>
+<ul class="list">
+<li>Каждый раздел и подраздел открывается отдельной страницей. Выберите его в меню слева или переходите кнопками «Назад» и «Далее» внизу страницы.</li>
+<li>Поиск по сайту находится над меню: введите три буквы или больше.</li>
+<li>В конце каждого раздела перечислены источники. Если источники расходятся в датах или цифрах, это сказано в тексте.</li>
+</ul>
+<div class="note"><b>О точности.</b> Все сведения взяты из опубликованных документов, научных статей и официальных сообщений, ссылки на них приведены. Там, где событие известно только по преданию или по поздним пересказам, это оговорено. Сайт неофициальный и не связан ни с одной из афонских обителей.</div>
+</section>
+
+<section id="s2" data-pg="s2">
+<h2>Хронология</h2>
+<p>Главные вехи тысячелетней истории. Подробности и источники приведены в тематических разделах.</p>
+<ul class="timeline">
+<li><span class="y">1016</span><span>Февральский акт Великой Лавры подписывает среди 22 игуменов Герасим, игумен обители «Роса» (по мнению исследователей, Ксилурга).</span></li>
+<li><span class="y">XI в.</span><span>Постриг на Афоне прп. Антония, основателя Киево-Печерского монастыря (в «Повести временных лет» рассказ помещён под 1051 годом).</span></li>
+<li><span class="y">1142</span><span>Опись имущества Ксилурга: в библиотеке названы русские книги.</span></li>
+<li><span class="y">1169</span><span>Акт прота Иоанна передаёт русским монастырь Фессалоникийца, святого Пантелеимона.</span></li>
+<li><span class="y">1191–1192</span><span>Сербский царевич Растко принимает постриг в Русике и становится святым Саввой Сербским.</span></li>
+<li><span class="y">1307–1309</span><span>Каталанские наёмники разоряют Афон.</span></li>
+<li><span class="y">1363–1373</span><span>Будущий митрополит Московский Киприан живёт на Афоне.</span></li>
+<li><span class="y">1518</span><span>Из Ватопеда в Москву по просьбе Василия III прибывает Максим Грек.</span></li>
+<li><span class="y">1556</span><span>Иван IV жалует Хиландару подворье в Китай-городе и право беспошлинно собирать милостыню.</span></li>
+<li><span class="y">1586</span><span>Царь Феодор Иоаннович подтверждает Хиландару московский двор «в вечный поминок».</span></li>
+<li><span class="y">1648</span><span>13 октября Москва встречает список Иверской иконы Богоматери.</span></li>
+<li><span class="y">1654–1655</span><span>Арсений Суханов отбирает на Афоне греческие рукописи для исправления книг.</span></li>
+<li><span class="y">1667</span><span>Игумены всех афонских монастырей просят царя Алексея Михайловича стать «новым ктитором» Русика.</span></li>
+<li><span class="y">1725–1745</span><span>Паломничества Василия Григоровича-Барского на Афон.</span></li>
+<li><span class="y">1746–1763</span><span>Прп. Паисий Величковский на Афоне, возрождение Ильинского скита.</span></li>
+<li><span class="y">1841</span><span>Русская братия поселяется в келлии Серай, будущем Андреевском скиту.</span></li>
+<li><span class="y">1867</span><span>Великий князь Алексей Александрович на Афоне закладывает собор Андреевского скита.</span></li>
+<li><span class="y">1875</span><span>Первый русский игумен Пантелеимонова монастыря Макарий (Сушкин). Основан Новый Афон в Абхазии.</span></li>
+<li><span class="y">1888</span><span>Александр III с семьёй посещает Новоафонский монастырь.</span></li>
+<li><span class="y">1900</span><span>Освящение собора Андреевского скита.</span></li>
+<li><span class="y">1913</span><span>Имяславская смута: сотни русских иноков вывезены с Афона в Одессу.</span></li>
+<li><span class="y">1938</span><span>Кончина прп. Силуана Афонского.</span></li>
+<li><span class="y">1966</span><span>Греция впервые с войны допускает в Пантелеимонов монастырь иноков из СССР.</span></li>
+<li><span class="y">1972</span><span>Первое посещение Афона Патриархом Московским (Пимен).</span></li>
+<li><span class="y">2011</span><span>Пояс Пресвятой Богородицы из Ватопеда в 15 городах России.</span></li>
+<li><span class="y">2013</span><span>Патриарх Кирилл совершает литургии в Пантелеимоновом монастыре.</span></li>
+<li><span class="y">2014</span><span>Дары волхвов из монастыря Святого Павла в Москве и Санкт-Петербурге.</span></li>
+<li><span class="y">2016</span><span>Празднование 1000-летия русского монашества на Афоне.</span></li>
+<li><span class="y">2025</span><span>Новые правила приёма паломников на Святой Горе.</span></li>
+</ul>
+</section>
+
+<section id="s3"><div class="pg-intro" data-pg="s3">
+<h2>Древняя Русь и Афон</h2>
+<p>Русские иноки появились на Святой Горе вскоре после Крещения Руси. Документы XI–XII веков называют их обитель «монастырём Роса», а затем «монастырём Ксилурга» («Древодела»). В 1169 году русская братия получила монастырь святого Пантелеимона, который с тех пор называют Русиком.</p>
+
+</div><div class="pg-sub" data-pg="s3-1016"><p class="crumb"><a href="#s3">Древняя Русь и Афон</a></p><h3 id="s3-1016">Акт 1016 года</h3>
+<p>Самое раннее документальное свидетельство о русском монастыре на Афоне — акт Великой Лавры, составленный в феврале 1016 года. Под ним стоят 22 подписи афонских игуменов. Среди них подписался Герасим, игумен «обители Роса». Исследователи отождествляют эту обитель с монастырём Ксилургу, посвящённым Успению Богородицы.</p>
+<div class="doc"><span class="dh">Акт Великой Лавры, февраль 1016 г.</span>Подпись: «Герасим, игумен монастыря Роса» (в пересказе исследователей). Хранится в архиве Великой Лавры. Издан в серии «Archives de l’Athos»: Actes de Lavra, t. I (Paris, 1970).<span class="meta">По Д. В. Зубову, «Русский Афон», т. 4, гл. II.</span></div>
+<p>Именно от этого документа ведётся счёт «тысячелетия русского монашества на Афоне», которое Русская Церковь торжественно отметила в 2016 году.</p>
+
+</div><div class="pg-sub" data-pg="s3-xylourgou"><p class="crumb"><a href="#s3">Древняя Русь и Афон</a></p><h3 id="s3-xylourgou">Монастырь Ксилургу</h3>
+<p>Первое прямое упоминание Ксилурга относится к 1030 году: его игумен Феодул купил келью за 22 номисмы, сделку подписали прот и одиннадцать монахов. В 1048 году в питтакии императора Константина IX Мономаха Ксилург назван «лаврой», то есть крупной обителью.</p>
+<p>14 декабря 1142 года, при назначении игумена Христофора, была составлена опись имущества Ксилурга. В ней перечислены русские книги: это одно из древнейших свидетельств русской книжности на Афоне.</p>
+<p>Ксилургу существует и сегодня как скит Пантелеимонова монастыря. В 2013 году его посетил Патриарх Московский Кирилл.</p>
+
+</div><div class="pg-sub" data-pg="s3-anthony"><p class="crumb"><a href="#s3">Древняя Русь и Афон</a></p><h3 id="s3-anthony">Преподобный Антоний Печерский</h3>
+<p>По «Повести временных лет» (рассказ помещён под 1051 годом), уроженец Любеча Антилл ушёл на Святую Гору, принял там постриг с именем Антоний, а затем по благословению афонского игумена вернулся на Русь и поселился в пещере на Берестовой горе под Киевом. Из его пещеры вырос Киево-Печерский монастырь, первая великая обитель Руси.</p>
+<p>В каком афонском монастыре постригся Антоний, неизвестно. Предание об Эсфигмене оспаривали ещё Порфирий Успенский (1846), архимандрит Антонин (Капустин) (1859) и Е. Е. Голубинский. Ряд исследователей считает, что это был русский Ксилург.</p>
+
+</div><div class="pg-sub" data-pg="s3-1169"><p class="crumb"><a href="#s3">Древняя Русь и Афон</a></p><h3 id="s3-1169">Передача монастыря святого Пантелеимона, 1169</h3>
+<p>В XII веке русская братия Ксилурга разрослась, и ей стало тесно. В 1169 году афонский прот Иоанн актом передал русскому игумену Лаврентию запустевший монастырь Фессалоникийца, посвящённый святому великомученику Пантелеимону. Ксилургу остался скитом при новом монастыре. С этого времени Пантелеимонов монастырь в греческих документах называют «монастырём Росов» (Русиком).</p>
+<div class="doc"><span class="dh">Акт прота Иоанна, 1169 г.</span>Передача обители Фессалоникийца игумену Лаврентию и объединение её с Ксилургом. Публикация с русским переводом и комментарием: Д. В. Зубов, Е. А. Пирогов, П. В. Кузенков. Афонские акты XI–XII вв. по истории русского монашества на Святой Горе // Метафраст. 2020. № 1 (3). С. 13–59.<span class="meta">Там же опубликованы акт 1018 г. (подпись Леонтия, игумена монастыря Фессалоникийца) и опись Ксилурга 1142 г.</span></div>
+<p>В 1969 году Пантелеимонов монастырь отмечал своё 800-летие от этого акта.</p>
+
+</div><div class="pg-sub" data-pg="s3-sava"><p class="crumb"><a href="#s3">Древняя Русь и Афон</a></p><h3 id="s3-sava">Святой Савва Сербский в Русике</h3>
+<p>В 1191 или 1192 году на Афон бежал юный сербский царевич Растко, сын великого жупана Стефана Немани. Постриг он принял в русском монастыре святого Пантелеимона с именем Савва. Впоследствии святитель Савва основал вместе с отцом сербский Хиландар и стал первым архиепископом Сербским. Предание о его постриге в Русике хранят и сербская, и русская традиции.</p>
+<p>Древнейшие восточнославянские рукописи Афона, Стихирарь конца XII века (№ 307) и Ирмологий начала XIII века (№ 308), хранятся в библиотеке Хиландара.</p>
+
+</div><div class="pg-sub" data-pg="s3-13c"><p class="crumb"><a href="#s3">Древняя Русь и Афон</a></p><h3 id="s3-13c">XIII век: латиняне и Галицкая Русь</h3>
+<p>После взятия Константинополя крестоносцами в 1204 году Афон вошёл в Фессалоникийское королевство латинян. В 1208 году монахи обратились к папе Иннокентию III, и тот взял Святую Гору под защиту. Набеги из латинского замка Франкокастро продолжали разорять обители.</p>
+<p>В эти годы связи с Русью не прерывались. Около 1219–1220 годов на Афоне побывал игумен Киево-Печерского монастыря Досифей; он привёз на Русь афонский чин пения псалмов. Галицкий князь Даниил Романович пригласил на Русь афонских иеромонахов Иоасафа и Василия; Иоасаф был поставлен епископом. Болгарский хрисовул 1342 года для Зографа перечисляет иноков Святой Горы: «греци, болгаре, потом же сербе, русси, ивере».</p>
+<p>В 1307–1309 годах Афон опустошили каталанские наёмники. Пострадал и русский монастырь. Его права впоследствии подтверждали византийские императоры: Андроник II (хрисовул 1311 г.), Иоанн V (1353) и Мануил II (простагма 1406 г.).</p>
+<div class="src"><h4>Источники</h4><ol>
+<li>Зубов Д. В. Русский Афон XIX–XX вв. Т. 4: История Русского Свято-Пантелеимонова монастыря с древнейших времён до 1735 г. Гл. II, III. <a href="https://azbyka.ru/otechnik/Istorija_Tserkvi/russkij-afon-19-20-vekov-istorija-russkogo-svjato-panteleimonova-monastyrja-na-afone-s-drevnejshih-vremen-do-1735-goda-tom-4/3">азбука.ру (гл. II)</a>, <a href="https://azbyka.ru/otechnik/Istorija_Tserkvi/russkij-afon-19-20-vekov-istorija-russkogo-svjato-panteleimonova-monastyrja-na-afone-s-drevnejshih-vremen-do-1735-goda-tom-4/4">гл. III</a>.</li>
+<li>Зубов Д. В., Пирогов Е. А., Кузенков П. В. Афонские акты XI–XII вв. по истории русского монашества на Святой Горе // Метафраст. 2020. № 1 (3). С. 13–59. <a href="https://publishing.mpda.ru/index.php/metaphrast/article/download/184/490">PDF</a>.</li>
+<li>Byzantinorossica. Свод византийских свидетельств о Руси. Т. 3 / пер. М. В. Бибикова. М., 2018. <a href="https://azbyka.ru/otechnik/books/file/26664-BYZANТINOROSSICA-Свод-византийских-свидетельств-о-Руси-Том-3.pdf">PDF</a>.</li>
+<li>Августин (Никитин), архим. Афон и Русская Православная Церковь. <a href="https://azbyka.ru/otechnik/Avgustin_Nikitin/afon-i-russkaja-pravoslavnaja-tserkov/">азбука.ру</a>.</li>
+<li>История Русского Православного Зарубежья. Т. I, кн. 1. Гл. «История Русского Афона». <a href="https://www.azbyka.ru/otechnik/Istorija_Tserkvi/istorija-russkogo-pravoslavnogo-zarubezhja-tom-i-russkoe-pravoslavnoe-zarubezhe-do-1917-g-kniga-1-russkoe-pravoslavnoe-prisutstvie-na-hristianskom-vostoke-10-nach-20-v/2_12">азбука.ру</a>.</li>
+</ol></div>
+</div></section>
+
+<section id="s4"><div class="pg-intro" data-pg="s4">
+<h2>Книжность и исихазм</h2>
+<p>В XIV–XV веках Афон стал для Руси главной школой монашеской жизни. Отсюда шли переводы святоотеческих книг, уставы общежития и учение об умной молитве (исихазм), с которым связано духовное возрождение эпохи преподобного Сергия Радонежского.</p>
+
+</div><div class="pg-sub" data-pg="s4-books"><p class="crumb"><a href="#s4">Книжность и исихазм</a></p><h3 id="s4-books">Переписчики и переводчики</h3>
+<p>Русские иноки переписывали и переводили на Афоне книги для родной Церкви. В 1386 году на Святой Горе работали новгородцы Иван и Добрило. Список «Тактикона» Никона Черногорца, сделанный в Новгороде в 1397 году, восходит к оригиналу, вывезенному с Афона игуменом Иларионом. В 1425 году иеродиакон Иаков перевёл «Постническое слово», как сказано в записи, «в святей горе Афонстей».</p>
+
+</div><div class="pg-sub" data-pg="s4-people"><p class="crumb"><a href="#s4">Книжность и исихазм</a></p><h3 id="s4-people">Люди Святой Горы на Руси</h3>
+<ul class="list">
+<li><b>Киприан</b>, будущий митрополит Московский (с 1390 г.), около десяти лет (примерно 1363–1373) жил на Афоне и много сделал для русской книжности.</li>
+<li><b>Дионисий</b> пришёл с Афона при Дмитрии Донском, основал Спасо-Каменный монастырь на Кубенском озере, в 1418–1425 годах был епископом Ростовским.</li>
+<li><b>Арсений Коневский</b> три года провёл на Афоне; основанная им в 1398 году обитель на Коневце жила по афонскому общежительному уставу.</li>
+<li><b>Зосима</b>, иеродиакон Троице-Сергиевой лавры, побывал на Афоне в 1420 году.</li>
+<li><b>Пахомий Серб</b>, агиограф, прибыл с Афона в Москву около 1440 года и поселился в Троице-Сергиевой обители.</li>
+<li><b>Нил Сорский</b> (†1508) жил на Афоне и после возвращения основал скит на реке Соре, ставший образцом русского скитского жительства.</li>
+</ul>
+
+</div><div class="pg-sub" data-pg="s4-hesychasm"><p class="crumb"><a href="#s4">Книжность и исихазм</a></p><h3 id="s4-hesychasm">Исихазм и «Добротолюбие»</h3>
+<p>Учение об умном делании пришло на Русь уже при митрополите Феогносте (1328–1353). Центром его стал Троице-Сергиев монастырь; его ученик Епифаний Премудрый побывал на Афоне. На Русь переходят творения Исаака Сирина, Иоанна Лествичника, Симеона Нового Богослова, Григория Синаита.</p>
+<p>Через четыре века этот путь повторил прп. Паисий Величковский. Летом 1746 года он пришёл на Афон, в 1750 году принял мантию, в 1758 году был рукоположен в иеромонахи и с умножившейся братией поселился в скиту пророка Илии при монастыре Пантократор. В 1763 году он ушёл в Молдавию. Его славянский перевод «Добротолюбия», изданный в Москве в 1793 году, стал основой возрождения старчества в Оптиной пустыни и по всей России.</p>
+<div class="src"><h4>Источники</h4><ol>
+<li>Августин (Никитин), архим. Афон и Русская Православная Церковь (Обзор церковно-литературных связей). <a href="https://azbyka.ru/otechnik/Avgustin_Nikitin/afon-i-russkaja-pravoslavnaja-tserkov/">азбука.ру</a>.</li>
+<li>Паисий Величковский // Большая российская энциклопедия. <a href="https://bigenc.ru/c/paisii-velichkovskii-d46d9e">bigenc.ru</a>.</li>
+<li>Четвериков С., прот. Молдавский старец Паисий Величковский. Ч. 3: Жизнь на Афоне (1746–1763). <a href="https://azbyka.ru/otechnik/Sergij_Chetverikov/moldavskij-starets-paisij-velichkovskij/3">азбука.ру</a>.</li>
+</ol></div>
+</div></section>
+
+<section id="s5"><div class="pg-intro" data-pg="s5">
+<h2>Московское царство и Афон</h2>
+<p>После падения Константинополя в 1453 году Москва осталась единственным независимым православным государством. Афонские обители, жившие под властью турок и платившие подати, всё чаще обращались за помощью к московским государям. Те брали их под покровительство, давали жалованные грамоты, подворья и милостыню, а взамен просили молиться о царском доме.</p>
+
+</div><div class="pg-sub" data-pg="s5-maxim"><p class="crumb"><a href="#s5">Московское царство и Афон</a></p><h3 id="s5-maxim">Максим Грек</h3>
+<p>В 1515 году великий князь Василий III попросил Ватопед прислать учёного монаха для перевода и исправления книг. Вместо престарелого Саввы прислали ватопедского инока Максима, уроженца Арты, учившегося в Италии. В 1518 году он прибыл в Москву. Максим Грек перевёл на славянский Толковую Псалтирь и множество других книг, но был осуждён на соборах 1525 и 1531 годов и провёл долгие годы в заточении. Скончался он около 1556 года в Троице-Сергиевой лавре; Русская Церковь прославила его в лике святых.</p>
+
+</div><div class="pg-sub" data-pg="s5-ivan"><p class="crumb"><a href="#s5">Московское царство и Афон</a></p><h3 id="s5-ivan">Иван IV и Хиландар</h3>
+<p>Самые подробные сведения о покровительстве Ивана Грозного относятся к сербскому монастырю Хиландар. В 1555 году Хиландар был принят под покровительство царя как «другая богомолья» после русского Пантелеимонова монастыря.</p>
+<ul class="list">
+<li>В марте 1556 года Хиландар получил жалованную грамоту на подворье в Китай-городе у Никольской улицы (оригинал утрачен; сохранилась подтвердительная грамота 1571 г.).</li>
+<li>В июле 1556 года выдана указная грамота на беспошлинный проезд и сбор милостыни.</li>
+<li>В феврале 1557 года Хиландар получил от Ивана IV и его брата Георгия денежные пожалования и катапетасму, завесу для царских врат.</li>
+</ul>
+<p>Большинство подлинников этих грамот утрачено, сведения о них сохранила Посольская книга 1517–1571 годов.</p>
+
+</div><div class="pg-sub" data-pg="s5-feodor"><p class="crumb"><a href="#s5">Московское царство и Афон</a></p><h3 id="s5-feodor">Царь Феодор Иоаннович</h3>
+<p>Сын Грозного продолжил дело отца. В августе 1584 года он отправил в Константинополь 40 соболей и 600 рублей патриарху и 290 рублей монастырям, прося вписать в синодик отца (в иночестве Иону), мать Анастасию и брата, царевича Ивана. Ризы, назначенные Пантелеимонову монастырю «ради поминовения царевича Ивана», царь велел передать Ватопеду, так как Русик к тому времени запустел.</p>
+<p>В сентябре 1586 года царь подтвердил Хиландару двор в Китай-городе у Богоявленского монастыря «в вечный поминок», с золотой печатью. В те же годы в Москве за милостыней бывали старцы Лавры, Ксенофонта, Ксиропотама, Кутлумуша, Дионисиата и Иверского монастыря.</p>
+
+</div><div class="pg-sub" data-pg="s5-alexis"><p class="crumb"><a href="#s5">Московское царство и Афон</a></p><h3 id="s5-alexis">Царь Алексей Михайлович</h3>
+<p>При Алексее Михайловиче связи с Афоном достигли наибольшей полноты. В Москву привозили списки Иверской «Вратарницы» и Хиландарской «Троеручицы». В 1653–1655 годах келарь Арсений Суханов по поручению патриарха Никона отбирал на Афоне греческие рукописи для исправления богослужебных книг.</p>
+<p>В 1667 году игумены всех афонских монастырей написали царю общее послание о помощи Русику. Греческим обителям, писали они, помогают константинопольские вельможи, сербским — сербы, болгарским — болгары, а русский монастырь «ниоткуда не имеет помощи». Игумены просили царя стать «новым ктитором» обители.</p>
+<div class="doc"><span class="dh">Послание афонских игуменов царю Алексею Михайловичу, 1667 г.</span>РГАДА, ф. 52 (Сношения России с Грецией), оп. 2, № 622. Доставлено в Москву архимандритом Никодимом в июне 1667 г. Публикация: Богословский вестник. 2010. № 10.<span class="meta">Публикаторы отмечают поездки игуменов Русика в Москву в 1626 (Мелетий), 1636 (Иоанн), 1642 (Григорий) и 1660 (Дионисий) гг.</span></div>
+<div class="src"><h4>Источники</h4><ol>
+<li>Добычина А. С. Грамоты Ивана IV Хиландарскому и Рильскому монастырям. Институт славяноведения РАН, 2020. <a href="https://inslav.ru/sites/default/files/2020_materialy_gramoty_ivana_groznogo.pdf">PDF</a>.</li>
+<li>Муравьёв А. Н. Сношения России с Востоком по делам церковным. Гл. IV: Сношения с Востоком при царе Феодоре Иоанновиче. <a href="https://azbyka.ru/otechnik/Andrej_Muravev/snoshenija-rossii-s-vostokom-po-delam-tserkovnym/4">азбука.ру</a>.</li>
+<li>Послание афонских игуменов к царю Алексею Михайловичу (1667) // Богословский вестник. 2010. № 10. <a href="https://publishing.mpda.ru/index.php/theological-herald/article/download/993/875/1212">PDF</a>.</li>
+<li>Maximus the Greek // Wikipedia. <a href="https://en.wikipedia.org/wiki/Maximus_the_Greek">en.wikipedia.org</a>.</li>
+<li>Фонкич Б. Л. [Об иверских рукописях, купленных Арсением Сухановым] // Палестинский сборник. 1971. Вып. 23 (86). <a href="https://www.orientalstudies.ru/rus/images/pdf/journals/PPS_23_86_1971_03_fonkich.pdf">PDF</a>.</li>
+</ol></div>
+</div></section>
+
+<section id="s6"><div class="pg-intro" data-pg="s6">
+<h2>Царская семья и Афон</h2>
+<p>Для русских государей покровительство афонским обителям было делом и благочестия, и долга перед единоверцами. Цари жаловали грамоты и милостыню, вписывали себя и родных в монастырские синодики, а члены императорской фамилии XIX века лично приезжали на Святую Гору.</p>
+
+</div><div class="pg-sub" data-pg="s6-tsars"><p class="crumb"><a href="#s6">Царская семья и Афон</a></p><h3 id="s6-tsars">Цари-ктиторы XVI–XVIII веков</h3>
+<ul class="list">
+<li><b>Иван IV</b> принял под покровительство Хиландар, дал ему московское подворье и право сбора милостыни (1555–1571).</li>
+<li><b>Феодор Иоаннович</b> заказывал поминовение отца и брата на Востоке и подтвердил Хиландару московский двор (1586).</li>
+<li><b>Михаил Феодорович</b> давал афонским обителям проезжие грамоты на приезд за милостыней: Ватопеду и Пантелеимонову монастырю в 1626 году, Филофею в 1641 году.</li>
+<li><b>Алексей Михайлович</b> получил от Ватопеда крест и главу святителя Иоанна Златоуста, оставленные в Москве в 1656 году, и щедро одарил обитель. Он же получил в 1667 году просьбу всех афонских игуменов стать ктитором Русика.</li>
+<li><b>Пётр I</b> в 1718 году назначил константинопольскому престолу ежегодное пожалование соболями на 3000 рублей.</li>
+<li>В 1735 году «палестинские штаты» установили постоянное жалованье десяти афонским монастырям.</li>
+</ul>
+
+</div><div class="pg-sub" data-pg="s6-1867"><p class="crumb"><a href="#s6">Царская семья и Афон</a></p><h3 id="s6-1867">Великий князь Алексей Александрович, 1867</h3>
+<p>16 июня 1867 года сын Александра II великий князь Алексей Александрович посетил Святую Гору. В Андреевском скиту он заложил первый камень соборного храма во имя апостола Андрея Первозванного. Собор строился в память спасения Александра II от покушения в Париже в том же 1867 году. В Пантелеимоновом монастыре сохранился снимок великого князя среди духовников обители, датированный тем же днём; он опубликован на портале Росархива «Россия и Афон».</p>
+
+</div><div class="pg-sub" data-pg="s6-alexander3"><p class="crumb"><a href="#s6">Царская семья и Афон</a></p><h3 id="s6-alexander3">Император Александр III и его семья</h3>
+<p>Андреевский скит получил подворье в Санкт-Петербурге. Храм Благовещения на подворье был заложен 8 сентября 1889 года в память чудесного спасения Александра III и его семьи при крушении царского поезда у станции Борки 17 октября 1888 года. Строительство обошлось в 150 тысяч рублей.</p>
+<p>24 сентября (6 октября) 1888 года Александр III, императрица Мария Фёдоровна и цесаревич Николай посетили Новоафонский монастырь в Абхазии, основанный иноками афонского Пантелеимонова монастыря. В память посещения там построили часовню, а для монастырской электростанции император подарил две турбины.</p>
+<p>Колокол весом 300 пудов для Андреевского скита пожертвовала императрица Мария Александровна, супруга Александра II. Августейшим покровителем скита считался великий князь Сергий Александрович.</p>
+
+</div><div class="pg-sub" data-pg="s6-nicholas2"><p class="crumb"><a href="#s6">Царская семья и Афон</a></p><h3 id="s6-nicholas2">Император Николай II</h3>
+<p>В правление Николая II русское присутствие на Афоне достигло наибольшего размаха. В 1912 году Святую Гору заняли греческие войска. Россия не признала греческого протектората над Святой Горой и выступала за совместное управление Афоном православными государствами, но эти предложения не были приняты.</p>
+<p>30 января 1914 года иеромонахи Андреевского скита Макарий и Питирим были приняты императором в Царском Селе и поднесли ему икону Всемилостивого Спаса XV века. 13 февраля 1914 года Николай II принял депутацию из четырёх афонских иноков-имяславцев, высланных со Святой Горы.</p>
+<div class="src"><h4>Источники</h4><ol>
+<li>Арсений (Стадницкий), еп. В стране священных воспоминаний. <a href="https://azbyka.ru/otechnik/Arsenij_Stadnickij/v-strane-svjashhennyh-vospominanij/13">азбука.ру</a>.</li>
+<li>Шкаровский М. В. Русские обители Афона и Элладская Церковь в XX веке. Гл. «Подворье Свято-Андреевского скита в Санкт-Петербурге». <a href="https://azbyka.ru/otechnik/Istorija_Tserkvi/russkie-obiteli-afona-i-elladskaja-tserkov-v-20-veke/3">азбука.ру</a>.</li>
+<li>Новый Афон // Большая российская энциклопедия. <a href="https://bigenc.ru/c/novyi-afon-03d1f7">bigenc.ru</a>.</li>
+<li>Чесноков Н. П. Подлинные жалованные грамоты русских государей на Афоне // Каптеревские чтения. Вып. 15. М., 2017. <a href="https://kapterev.csu.ru/data/kapterev_15_06.pdf">PDF</a>.</li>
+<li>Чеснокова Н. П. [О жалованных грамотах греческим иерархам и монастырям] // Каптеревские чтения. Вып. 17. <a href="https://kapterev.csu.ru/data/kapterev_17_07.pdf">PDF</a>.</li>
+<li>Портал Росархива «Россия и Афон»: «Великий князь Алексей Александрович среди духовников монастыря Святого Пантелеимона на Афоне. 1867 г. июня 16». <a href="https://afon.rusarchives.ru/dokumenty/velikiy-knyaz-aleksey-aleksandrovich-sredi-duhovnikov-monastyrya-svyatogo-panteleimona-na">afon.rusarchives.ru</a>.</li>
+<li>Алфеев И., митр. Священная тайна Церкви. Гл. X. <a href="https://azbyka.ru/otechnik/Ilarion_Alfeev/svjashennaja-tajna-tserkvi/10_2">азбука.ру</a>.</li>
+</ol></div>
+</div></section>
+
+<section id="s7"><div class="pg-intro" data-pg="s7">
+<h2>Русские обители на Святой Горе</h2>
+<p>За тысячу лет у русских на Афоне сменилось несколько обителей. Сегодня главная из них — Свято-Пантелеимонов монастырь, один из двадцати правящих монастырей Святой Горы. В XIX веке к нему прибавились большие русские скиты и десятки келлий.</p>
+
+</div><div class="pg-sub" data-pg="s7-panteleimon"><p class="crumb"><a href="#s7">Русские обители на Святой Горе</a></p><h3 id="s7-panteleimon">Свято-Пантелеимонов монастырь (Русик)</h3>
+<p>Монастырь получил русскую братию в 1169 году. После разорений и обнищания XVI–XVIII веков русских в нём почти не осталось: по свидетельству Григоровича-Барского, в 1726 году там жили двое русских и двое болгарских монахов при игумене-болгарине, а в 1735 году монастырь был объявлен греческим.</p>
+<p>Возрождение началось в 1830-х годах, когда в обитель пришли иеромонахи Аникита (князь Ширинский-Шахматов) и Иероним (Соломенцов, †1885). В 1861 году собор старцев отправил в Россию иеромонаха Арсения (Минина) за пожертвованиями. В 1875 году игуменом стал первый за много веков русский настоятель, архимандрит Макарий (Сушкин). К 1903 году в монастыре было 1446 насельников, к 1913 году — больше двух тысяч.</p>
+<p>Большой колокол монастыря весит около 13 тонн при диаметре 2,7 метра и считается крупнейшим на Балканах. Монастырская библиотека хранит около 1320 греческих и до 600 славянских рукописей, а архив — греческие и сербские акты 1030–1430 годов.</p>
+
+</div><div class="pg-sub" data-pg="s7-old"><p class="crumb"><a href="#s7">Русские обители на Святой Горе</a></p><h3 id="s7-old">Старый Руссик и Ксилургу</h3>
+<p>Старым Руссиком называют древнее место русского монастыря на склоне горы, выше нынешней приморской обители. Здесь сохранились постройки XIX века, а в 2010-х годах шла их реставрация, которую в 2013 году осмотрел Патриарх Кирилл. Ксилургу, первая русская обитель на Афоне, ныне скит Пантелеимонова монастыря.</p>
+
+</div><div class="pg-sub" data-pg="s7-andrew"><p class="crumb"><a href="#s7">Русские обители на Святой Горе</a></p><h3 id="s7-andrew">Андреевский скит (Серай)</h3>
+<p>В 1841 году русская братия поселилась в ватопедской келлии Серай близ Кареи. Ктитором её был писатель А. Н. Муравьёв, добившийся возведения келлии в скит. В 1860 году скит получил подворье в Константинополе, позднее — в Санкт-Петербурге и других городах. Собор апостола Андрея Первозванного, заложенный великим князем Алексеем Александровичем в 1867 году и освящённый в 1900 году, стал одним из крупнейших храмов Балкан. Скит стоит на земле Ватопеда и подчиняется этому монастырю.</p>
+
+</div><div class="pg-sub" data-pg="s7-elijah"><p class="crumb"><a href="#s7">Русские обители на Святой Горе</a></p><h3 id="s7-elijah">Ильинский скит</h3>
+<p>Скит пророка Илии при монастыре Пантократор связан с именем прп. Паисия Величковского, жившего здесь в 1750-х годах. В XIX веке это был крупный малороссийский скит. В 2013 году его посетил Патриарх Кирилл. Ныне в скиту греческая братия.</p>
+<div class="src"><h4>Источники</h4><ol>
+<li>Пантелеимонов монастырь (Афон) // Азбука паломника. <a href="https://azbyka.ru/palomnik/Пантелеимонов_монастырь_(Афон)">азбука.ру</a>.</li>
+<li>История Русского Православного Зарубежья. Т. I, кн. 1. Гл. «История Русского Афона». <a href="https://www.azbyka.ru/otechnik/Istorija_Tserkvi/istorija-russkogo-pravoslavnogo-zarubezhja-tom-i-russkoe-pravoslavnoe-zarubezhe-do-1917-g-kniga-1-russkoe-pravoslavnoe-prisutstvie-na-hristianskom-vostoke-10-nach-20-v/2_12">азбука.ру</a>.</li>
+<li>Талалай М. Г., Фетисенко О. Л. К. Н. Леонтьев в эпистолярной хронике Андреевского скита на Афоне (1871–1874) // Русско-Византийский вестник. 2024. № 1 (16). С. 197–217. <a href="https://scientific-journals-spbda.ru/f/12-talalaj_fetisenko_rvv-1-2024.pdf">PDF</a>.</li>
+<li>Визит Патриарха Кирилла в Грецию и на Афон, июнь 2013 г. // ОВЦС МП. <a href="https://mospat.ru/en/news/52591">mospat.ru</a>.</li>
+</ol></div>
+</div></section>
+
+<section id="s8"><div class="pg-intro" data-pg="s8">
+<h2>Русские паломники на Афоне</h2>
+<p>Паломничество на Святую Гору — одна из самых долгих русских традиций. Паломники-монахи Средневековья, учёные путешественники XVIII–XIX веков, тысячи простых богомольцев начала XX века и нынешние паломники идут одним путём.</p>
+
+</div><div class="pg-sub" data-pg="s8-medieval"><p class="crumb"><a href="#s8">Русские паломники на Афоне</a></p><h3 id="s8-medieval">Средневековые паломники</h3>
+<p>Первые известные русские паломники были монахами: Антоний Печерский (XI в.), игумен Досифей (около 1220 г.), иеродиакон Зосима из Троице-Сергиевой лавры (1420 г.), Нил Сорский (до 1490 г.). Многие из них оставались на Святой Горе годами, переписывая книги и изучая устав.</p>
+
+</div><div class="pg-sub" data-pg="s8-barsky"><p class="crumb"><a href="#s8">Русские паломники на Афоне</a></p><h3 id="s8-barsky">Василий Григорович-Барский</h3>
+<p>Киевский паломник Василий Григорович-Барский побывал на Афоне дважды, в 1725–1726 и в 1744–1745 годах. Он описал и зарисовал все монастыри Святой Горы. Его свидетельство о запустении Русика (двое русских монахов в 1726 г.) — важнейший источник по истории монастыря. Афонские записки Барского изданы в Греции в 2009 году (720 с., под ред. П. Милонаса).</p>
+
+</div><div class="pg-sub" data-pg="s8-19c"><p class="crumb"><a href="#s8">Русские паломники на Афоне</a></p><h3 id="s8-19c">XIX век: учёные и писатели</h3>
+<p>В XIX веке на Афон приезжали и учёные, и писатели. Афонские рукописи описывали Порфирий (Успенский), Антонин (Капустин) и П. И. Севастьянов. А. Н. Муравьёв стал ктитором Андреевского скита. Философ К. Н. Леонтьев прибыл на Афон в июле 1871 года и с 28 октября жил в Андреевском скиту. Регулярные пароходные рейсы из Одессы сделали путь на Святую Гору доступным для тысяч простых богомольцев.</p>
+
+</div><div class="pg-sub" data-pg="s8-today"><p class="crumb"><a href="#s8">Русские паломники на Афоне</a></p><h3 id="s8-today">Паломники сегодня</h3>
+<p>По словам В. В. Путина, сказанным на Афоне в 2016 году, из России на Святую Гору приезжает больше 11 тысяч паломников в год. Паломник получает разрешение (диамонитирион) в паломническом бюро в Уранополисе и заранее договаривается о ночлеге с монастырём.</p>
+<p>С 1 января 2025 года на Афоне действуют новые правила: в киновиальных скитах можно принять не больше 200 паломников в месяц, в кириаконах прочих скитов — 50, в келлиях и каливах — 20. Приглашение подаётся в Паломническое бюро до полудня накануне прибытия, группы больше пяти человек не допускаются (кроме учащихся, послушников и военнослужащих).</p>
+<div class="src"><h4>Источники</h4><ol>
+<li>Августин (Никитин), архим. Афон и Русская Православная Церковь. <a href="https://azbyka.ru/otechnik/Avgustin_Nikitin/afon-i-russkaja-pravoslavnaja-tserkov/">азбука.ру</a>.</li>
+<li>Vasily Grigorovich-Barsky. Travelling in Mount Athos 1725–1726, 1744–1745. Agioritiki Estia, 2009. <a href="https://agioritikiestia.gr/en/vasily-grigorovich-barsky-travelling-in-mount-athos-1725-1726-1744-1745">agioritikiestia.gr</a>.</li>
+<li>Талалай М. Г., Фетисенко О. Л. К. Н. Леонтьев в эпистолярной хронике Андреевского скита на Афоне. <a href="https://scientific-journals-spbda.ru/f/12-talalaj_fetisenko_rvv-1-2024.pdf">PDF</a>.</li>
+<li>Речи В. В. Путина на Афоне, 28 мая 2016 г. <a href="https://orthochristian.com/93792.html">orthochristian.com</a>.</li>
+<li>Mt. Athos introduces new restrictions on pilgrim numbers starting 2025. <a href="https://orthochristian.com/165960.html">orthochristian.com</a>.</li>
+</ol></div>
+</div></section>
+
+<section id="s9"><div class="pg-intro" data-pg="s9">
+<h2>Афонские иноки в России</h2>
+<p>Путь вёл не только на Афон, но и с Афона. Афонские монахи приезжали на Русь учителями, переводчиками, сборщиками милостыни и хранителями святынь, а в XIX веке основывали в России подворья и даже новый монастырь.</p>
+
+</div><div class="pg-sub" data-pg="s9-teachers"><p class="crumb"><a href="#s9">Афонские иноки в России</a></p><h3 id="s9-teachers">Учители и книжники</h3>
+<p>С Афона на Русь пришли преподобные Антоний Печерский и Дионисий Каменский, агиограф Пахомий Серб (около 1440 г.) и Максим Грек (1518 г.). В XIII веке галицкий князь Даниил Романович пригласил афонских иеромонахов Иоасафа и Василия, а будущий митрополит Киприан принёс в Москву опыт афонской книжности.</p>
+
+</div><div class="pg-sub" data-pg="s9-delegations"><p class="crumb"><a href="#s9">Афонские иноки в России</a></p><h3 id="s9-delegations">Посольства за милостыней</h3>
+<p>С XVI века афонские монастыри регулярно отправляли в Москву старцев с грамотами и святынями. Царь Феодор Иоаннович отпускал через Смоленск старцев Лавры, Ксенофонта, Ксиропотама, Кутлумуша и Дионисиата. Игумены Русика приезжали в 1626, 1636, 1642 и 1660 годах. В 1648 году игумен Иверского монастыря Пахомий, собиравший милостыню в Москве, по просьбе архимандрита Никона (будущего патриарха) привёз список Иверской иконы. Подробнее о порядке таких приездов рассказано в разделе <a href="#s10">«Милостыня и пожертвования»</a>.</p>
+
+</div><div class="pg-sub" data-pg="s9-podvorya"><p class="crumb"><a href="#s9">Афонские иноки в России</a></p><h3 id="s9-podvorya">Афонские подворья в России</h3>
+<p>В XVI–XVII веках Хиландар имел двор в Китай-городе. В XIX веке русские афонские обители открыли подворья в Москве, Санкт-Петербурге, Одессе и других городах. Широко известна была Афонская часовня святого Пантелеимона у Владимирских ворот Китай-города в Москве; петербургское подворье Андреевского скита с храмом Благовещения построено в 1889–1890 годах.</p>
+<p>Через подворья шли сборы пожертвований, отправка паломников и святынь. В августе 1867 года иеромонах Арсений (Минин) из Пантелеимонова монастыря привёз святыни в московский Богоявленский монастырь.</p>
+
+</div><div class="pg-sub" data-pg="s9-newathos"><p class="crumb"><a href="#s9">Афонские иноки в России</a></p><h3 id="s9-newathos">Новый Афон</h3>
+<p>В 1875 году иноки Пантелеимонова монастыря основали на Черноморском побережье Кавказа, на берегу реки Псырдзха, Новоафонский Симоно-Кананитский монастырь. Разрушенный в Русско-турецкую войну 1877–1878 годов, он был отстроен с осени 1878 года и к 1890-м годам стал крупнейшим православным центром побережья. В 1888 году его посетил император Александр III с семьёй.</p>
+<div class="src"><h4>Источники</h4><ol>
+<li>Муравьёв А. Н. Сношения России с Востоком по делам церковным. Гл. IV. <a href="https://azbyka.ru/otechnik/Andrej_Muravev/snoshenija-rossii-s-vostokom-po-delam-tserkovnym/4">азбука.ру</a>.</li>
+<li>Translation of the Iveron Icon of the Mother of God to Moscow // OCA. <a href="https://www.oca.org/saints/lives/0578/10/13/102962-translation-of-the-ivron-icon-of-the-mother-of-god-to-moscow">oca.org</a>.</li>
+<li>Икона Божией Матери «Скоропослушница» // Азбука веры. <a href="https://azbyka.ru/days/ikona-skoroposlushnica">азбука.ру</a>.</li>
+<li>Новый Афон // Большая российская энциклопедия. <a href="https://bigenc.ru/c/novyi-afon-03d1f7">bigenc.ru</a>.</li>
+<li>Пантелеимонов монастырь (Афон) // Азбука паломника. <a href="https://azbyka.ru/palomnik/Пантелеимонов_монастырь_(Афон)">азбука.ру</a>.</li>
+</ol></div>
+</div></section>
+
+<section id="s10"><div class="pg-intro" data-pg="s10">
+<h2>Милостыня и пожертвования</h2>
+<p>Русская милостыня была для афонских обителей, обременённых турецкими податями и долгами, жизненно важной. За века сложился чёткий порядок: монастырь получал от царя жалованную грамоту, в которой указывалось, как часто и сколько старцев могут приезжать в Москву за милостыней.</p>
+
+</div><div class="pg-sub" data-pg="s10-gramoty"><p class="crumb"><a href="#s10">Милостыня и пожертвования</a></p><h3 id="s10-gramoty">Жалованные грамоты: сроки приезда</h3>
+<p>Сохранившиеся на Афоне подлинные грамоты русских государей позволяют проследить этот порядок по годам.</p>
+<table class="stack">
+<thead><tr><th>Дата</th><th>Монастырь</th><th>Условие</th></tr></thead>
+<tbody>
+<tr><td class="y">10.08.1591</td><td>Пантелеимонов</td><td>Кормовые деньги в дорогу: архимандриту по алтыну на день, священникам и старцам по пяти денег, слугам по три деньги</td></tr>
+<tr><td class="y">11.01.1626</td><td>Ватопед</td><td>Приезд «раз в четыре года, а не ежегодно»</td></tr>
+<tr><td class="y">22.07.1626</td><td>Пантелеимонов</td><td>Приезд «в четыре и в пять» лет</td></tr>
+<tr><td class="y">20.11.1641</td><td>Филофей</td><td>Приезд «в седьмой или осмой год», три-четыре старца и служка</td></tr>
+<tr><td class="y">29.02.1660</td><td>Пантелеимонов</td><td>Приезд «в четвертой или в пятой год», три-четыре старца и служка</td></tr>
+<tr><td class="y">19.05.1669</td><td>Иверский</td><td>Приезд «в четвертой год», четыре старца и служка</td></tr>
+<tr><td class="y">15.03.1688</td><td>Ватопед</td><td>Подтверждён четырёхлетний срок, соболя заменены деньгами</td></tr>
+</tbody></table>
+
+</div><div class="pg-sub" data-pg="s10-sums"><p class="crumb"><a href="#s10">Милостыня и пожертвования</a></p><h3 id="s10-sums">Суммы и дары</h3>
+<p>Милостыню давали деньгами и «мягкой рухлядью», то есть соболями. В 1656 году ватопедский архимандрит Дамаскин получил соболей на тысячу рублей и 400 рублей деньгами за оставленные в Москве крест и главу святителя Иоанна Златоуста, а также 400 рублей на дорогу.</p>
+<p>В 1735 году «палестинские штаты» установили постоянную милостыню десяти афонским монастырям: Ватопеду, Хиландару, Дионисиату, Зографу, монастырю Святого Павла, Ивирону, Филофею, Пантелеимонову, Великой Лавре и Эсфигмену. Обычно монастырь получал 35 рублей в год (175 рублей за пятилетний срок приезда), Ватопед — 100 рублей в год «в память» о святынях, привезённых при Алексее Михайловиче.</p>
+
+</div><div class="pg-sub" data-pg="s10-19c"><p class="crumb"><a href="#s10">Милостыня и пожертвования</a></p><h3 id="s10-19c">XIX–XX века: всенародная помощь</h3>
+<p>В XIX веке на смену царской милостыне пришли пожертвования всей России: купцов, благотворителей, простых верующих, членов императорской фамилии. Сборщики афонских обителей объезжали страну, а подворья в больших городах принимали вклады. На эти средства были построены огромные соборы и корпуса Пантелеимонова монастыря и Андреевского скита.</p>
+<p>Даже в советское время помощь не прекратилась полностью. После пожаров 1962 и 1968 годов Московская Патриархия передавала Пантелеимонову монастырю деньги и стройматериалы; в 1963 году Патриарх Алексий I подарил обители грузовик ГАЗ-51, монастырь получил также бульдозер «Беларусь» и автомобиль «Москвич».</p>
+<div class="src"><h4>Источники</h4><ol>
+<li>Чесноков Н. П. Подлинные жалованные грамоты русских государей на Афоне // Каптеревские чтения. Вып. 15. М., 2017. <a href="https://kapterev.csu.ru/data/kapterev_15_06.pdf">PDF</a>.</li>
+<li>Чеснокова Н. П. [О жалованных грамотах греческим иерархам и монастырям] // Каптеревские чтения. Вып. 17. <a href="https://kapterev.csu.ru/data/kapterev_17_07.pdf">PDF</a>.</li>
+<li>[Русский Свято-Пантелеимонов монастырь в 1950–1970-е гг.] // ОВЦС МП, аналитика. <a href="https://mospat.ru/ru/authors-analytics/92319/pdf">mospat.ru</a>.</li>
+</ol></div>
+</div></section>
+
+<section id="s11"><div class="pg-intro" data-pg="s11">
+<h2>Обмен дарами и святынями</h2>
+<p>Дары шли в обе стороны. С Афона в Россию привозили чудотворные иконы, мощи и книги; из России на Афон отправляли облачения, утварь, колокола и средства на строительство храмов.</p>
+
+</div><div class="pg-sub" data-pg="s11-icons"><p class="crumb"><a href="#s11">Обмен дарами и святынями</a></p><h3 id="s11-icons">Иконы с Афона</h3>
+<p><b>Иверская икона.</b> Точный список с чудотворной «Вратарницы» Иверского монастыря написал афонский монах Иамвлих по просьбе архимандрита Никона, переданной через иверского игумена Пахомия. 13 октября 1648 года икону торжественно встретили в Москве; позднее для неё построили Иверскую часовню у Воскресенских ворот при входе на Красную площадь.</p>
+<p><b>«Скоропослушница».</b> Чудотворная икона монастыря Дохиар (прославилась в 1664 году). Её списки в большом числе приходили в Россию в XIX веке; один из них — «Невская» в Свято-Троицком соборе Александро-Невской лавры, другой находился в Афонской часовне у Владимирских ворот Китай-города.</p>
+<p><b>«Троеручица»</b> Хиландара также была привезена в списках при Алексее Михайловиче.</p>
+
+</div><div class="pg-sub" data-pg="s11-relics"><p class="crumb"><a href="#s11">Обмен дарами и святынями</a></p><h3 id="s11-relics">Святыни и рукописи</h3>
+<ul class="list">
+<li>1586 г. — монастырь Пантократор прислал царю Феодору Иоанновичу мощи великомученика Феодора Стратилата в серебре.</li>
+<li>1656 г. — Ватопед оставил в Москве крест и главу святителя Иоанна Златоуста.</li>
+<li>1654–1655 гг. — Арсений Суханов вывез для патриарха Никона греческие рукописи из афонских библиотек, в том числе из Ивирона.</li>
+<li>1914 г. — иноки Андреевского скита поднесли Николаю II икону Всемилостивого Спаса XV века.</li>
+</ul>
+
+</div><div class="pg-sub" data-pg="s11-russia"><p class="crumb"><a href="#s11">Обмен дарами и святынями</a></p><h3 id="s11-russia">Дары из России</h3>
+<ul class="list">
+<li>1557 г. — Иван IV и его брат Георгий пожаловали Хиландару катапетасму.</li>
+<li>1584 г. — царь Феодор Иоанович велел передать ризы для поминовения царевича Ивана.</li>
+<li>XIX в. — колокол в 300 пудов для Андреевского скита от императрицы Марии Александровны.</li>
+<li>2016 г. — В. В. Путин передал Святой Горе факсимильное издание минология XI века, вывезенного с Афона в 1654 году.</li>
+</ul>
+
+</div><div class="pg-sub" data-pg="s11-modern"><p class="crumb"><a href="#s11">Обмен дарами и святынями</a></p><h3 id="s11-modern">Святыни Афона в современной России</h3>
+<p><b>Пояс Пресвятой Богородицы, 2011.</b> 20 октября 2011 года ковчег с Поясом из Ватопеда прибыл в Санкт-Петербург по приглашению Фонда святого апостола Андрея Первозванного. Святыня побывала в 15 городах, от Калининграда до Владивостока и Норильска; пребывание продлили до 27 ноября. Только в храме Христа Спасителя ей поклонились около 285 тысяч человек, а всего в России, по данным на конец ноября, больше двух миллионов. Очередь в Москве растягивалась на сутки.</p>
+<p><b>Дары волхвов, 2014.</b> В январе 2014 года святыня из монастыря Святого Павла была принесена в Москву, затем в Санкт-Петербург, Минск и Киев. Очередь в храм Христа Спасителя достигала 20 тысяч человек и девяти часов ожидания. Патриарх Кирилл назвал это возрождением традиции приносить святыни с Афона.</p>
+<p><b>Мощи прп. Силуана Афонского, 2016.</b> В дни празднования тысячелетия русского монашества на Афоне мощи святого были принесены в Москву и 24 сентября 2016 года возвращены на Святую Гору.</p>
+<div class="src"><h4>Источники</h4><ol>
+<li>Иверская икона Божией Матери // Моя Церковь. <a href="https://azbyka.ru/otechnik/Spravochniki/moja-tserkov/263">азбука.ру</a>; Translation of the Iveron Icon to Moscow // OCA. <a href="https://www.oca.org/saints/lives/0578/10/13/102962-translation-of-the-ivron-icon-of-the-mother-of-god-to-moscow">oca.org</a>.</li>
+<li>Икона «Скоропослушница» // Азбука веры. <a href="https://azbyka.ru/days/ikona-skoroposlushnica">азбука.ру</a>.</li>
+<li>Муравьёв А. Н. Сношения России с Востоком по делам церковным. Гл. IV. <a href="https://azbyka.ru/otechnik/Andrej_Muravev/snoshenija-rossii-s-vostokom-po-delam-tserkovnym/4">азбука.ру</a>.</li>
+<li>Почти 300 тысяч человек в Москве и более 2 млн в России поклонились Поясу Богородицы // Православие.ру. <a href="https://pravoslavie.ru/50086.html">pravoslavie.ru</a>.</li>
+<li>Около 20 тысяч человек стоят в очереди к Дарам волхвов // Российская газета. 9 января 2014. <a href="https://rg.ru/2014/01/09/dar.html">rg.ru</a>.</li>
+<li>Путин на Афоне // Лента.ру. 28 мая 2016. <a href="https://lenta.ru/articles/2016/05/28/putin_athos/">lenta.ru</a>.</li>
+<li>Moscow celebrates 1000 years of Russian presence on Athos // Синод РПЦЗ. <a href="https://synod.com/synod/eng2016/20160930_enathosmoscow.html">synod.com</a>.</li>
+</ol></div>
+</div></section>
+
+<section id="s12"><div class="pg-intro" data-pg="s12">
+<h2>Совместные богослужения и визиты</h2>
+<p>Общая молитва — главное содержание русско-афонских связей. Высокие гости из России на Афоне всегда начинали с молебна, а торжества в русских обителях собирали вместе греческих, русских и других святогорцев.</p>
+
+</div><div class="pg-sub" data-pg="s12-1900"><p class="crumb"><a href="#s12">Совместные богослужения и визиты</a></p><h3 id="s12-1900">Освящение собора Андреевского скита, 1900</h3>
+<p>Освящение собора апостола Андрея Первозванного в 1900 году стало общим праздником Святой Горы и России. На торжестве присутствовали Вселенский Патриарх Иоаким III, русский посол в Константинополе И. А. Зиновьев и адмирал А. А. Бирилев. За трапезой провозглашали здравицу августейшему покровителю обители, великому князю Сергию Александровичу.</p>
+
+</div><div class="pg-sub" data-pg="s12-1972"><p class="crumb"><a href="#s12">Совместные богослужения и визиты</a></p><h3 id="s12-1972">Патриарх Пимен на Афоне, 1972</h3>
+<p>Во второй половине октября 1972 года Патриарх Московский и всея Руси Пимен посетил Святую Гору и Пантелеимонов монастырь. Это было первое в истории посещение Афона Патриархом Московским. Для немногочисленной и состарившейся братии визит стал знаком того, что Русская Церковь о ней помнит.</p>
+
+</div><div class="pg-sub" data-pg="s12-2013"><p class="crumb"><a href="#s12">Совместные богослужения и визиты</a></p><h3 id="s12-2013">Патриарх Кирилл на Афоне, 2013</h3>
+<p>В июне 2013 года, во время визита в Элладскую Церковь, Патриарх Кирилл прибыл на Афон морем из Салоник. В Протате в Карее был отслужен благодарственный молебен, Патриарх встретился со Священной Епистасией. В Пантелеимоновом монастыре он совершил Божественную литургию 5 и 7 июня, помолился о почивших братиях и посетил место подвигов прп. Силуана. Патриарх побывал также в Великой Лавре, Ивироне, Пантократоре, Ильинском скиту, Зографе, Хиландаре, Ватопеде, Ксилурге и Андреевском скиту и осмотрел реставрацию Старого Руссика.</p>
+
+</div><div class="pg-sub" data-pg="s12-2016"><p class="crumb"><a href="#s12">Совместные богослужения и визиты</a></p><h3 id="s12-2016">Тысячелетие, 28 мая 2016</h3>
+<p>28 мая 2016 года, в год тысячелетия русского монашества на Афоне, Святую Гору посетили Патриарх Кирилл и президент России В. В. Путин. В Протатском соборе в Карее был совершён молебен, затем состоялась встреча со Священным Кинотом в присутствии президента Греции Прокописа Павлопулоса. В Пантелеимоновом монастыре гостей встретили Патриарх Кирилл и игумен обители схиархимандрит Иеремия (Алёхин). После благодарственного молебна гости поклонились святыням обители и побеседовали в монастырской библиотеке. Путин вспомнил о своём первом визите на Афон в 2005 году и сказал, что перемены в обители «просто чудесны».</p>
+
+</div><div class="pg-sub" data-pg="s12-moscow"><p class="crumb"><a href="#s12">Совместные богослужения и визиты</a></p><h3 id="s12-moscow">Празднование в Москве, 2016</h3>
+<p>Юбилей отмечали весь 2016 год. 26 января на Рождественских парламентских встречах в Совете Федерации прошла секция «Русь и Афон: к 1000-летию русского монашества на Святой Горе». С 16 марта по 17 апреля в храме Христа Спасителя работала фотовыставка о жизни афонских монастырей. 21–23 сентября в храме Христа Спасителя и Московской духовной академии прошла международная конференция (42 доклада учёных из десяти стран) и выставка «Русь и Афон. К 1000-летию присутствия русских на Святой Горе». Торжества открылись 21 сентября, в праздник Рождества Пресвятой Богородицы, богослужением, которое возглавил Патриарх Кирилл.</p>
+<div class="src"><h4>Источники</h4><ol>
+<li>Арсений (Стадницкий), еп. В стране священных воспоминаний. <a href="https://azbyka.ru/otechnik/Arsenij_Stadnickij/v-strane-svjashhennyh-vospominanij/13">азбука.ру</a>.</li>
+<li>[Русский Свято-Пантелеимонов монастырь в 1950–1970-е гг.] // ОВЦС МП. <a href="https://mospat.ru/ru/authors-analytics/92319/pdf">mospat.ru</a>.</li>
+<li>Patriarch Kirill’s visit to Greece and Mount Athos, June 2013 // ОВЦС МП. <a href="https://mospat.ru/en/news/52591">mospat.ru</a>.</li>
+<li>President Putin and Patriarch Kirill on Mount Athos, 28 May 2016 // ОВЦС МП. <a href="https://mospat.ru/en/news/49462/">mospat.ru</a>; речи В. В. Путина: <a href="https://orthochristian.com/93792.html">orthochristian.com</a>.</li>
+<li>Секция «Русь и Афон» на Рождественских парламентских встречах // ОВЦС МП. <a href="https://mospat.ru/ru/news/49847/pdf">mospat.ru</a>.</li>
+<li>Патриарх открыл выставку о жизни Афона // РИА Новости. 16.03.2016. <a href="https://ria.ru/20160316/1390864553.html">ria.ru</a>.</li>
+<li>Moscow celebrates 1000 years of Russian presence on Athos // Синод РПЦЗ. <a href="https://synod.com/synod/eng2016/20160930_enathosmoscow.html">synod.com</a>.</li>
+</ol></div>
+</div></section>
+
+<section id="s13"><div class="pg-intro" data-pg="s13">
+<h2>Испытания XX века</h2>
+<p>Начало XX века было временем наибольшего расцвета Русского Афона: по разным подсчётам, русских иноков было больше, чем греков. Но за несколько десятилетий войны, смута, революция и закрытые границы почти свели русское монашество на Святой Горе на нет.</p>
+
+</div><div class="pg-sub" data-pg="s13-1912"><p class="crumb"><a href="#s13">Испытания XX века</a></p><h3 id="s13-1912">Переход Афона к Греции, 1912–1913</h3>
+<p>В ноябре 1912 года, в ходе Первой Балканской войны, Афон заняли греческие войска. Окончательно принадлежность Святой Горы Греции была признана Лозаннским договором 1923 года. Россия выступала за международный статус Афона под покровительством православных государств, но не добилась этого. По одним русским подсчётам 1914 года, на Афоне было около 4100 русских иноков (больше половины всех монахов) и около 2700 греков.</p>
+
+</div><div class="pg-sub" data-pg="s13-imiaslavie"><p class="crumb"><a href="#s13">Испытания XX века</a></p><h3 id="s13-imiaslavie">Имяславская смута, 1913</h3>
+<p>В 1912–1913 годах русские обители раскололись в споре об имени Божием. 12 января 1913 года сторонники иеросхимонаха Антония (Булатовича) сместили игумена Андреевского скита Иеронима и избрали Давида. Священный Кинот 29 января осудил их. Летом 1913 года на Афон прибыли архиепископ Никон (Рождественский) и магистр богословия С. В. Троицкий с военными судами. Перепись 14–17 июня насчитала 661 «православного» и 517 «еретиков»; 360 человек на перепись не явились.</p>
+<p>9 июля 1913 года на пароходе «Херсон» в Одессу было отправлено 621 человек, 17 июля на пароходе «Чихачёв» — ещё 212. Всего, по разным источникам, Афон покинули от 600 до тысячи с лишним русских иноков. Вселенский Патриарх Герман V в декабре 1913 года запретил им возвращаться. 13 февраля 1914 года Николай II принял депутацию высланных монахов, а в 1914 году Московская синодальная контора смягчила отношение к ним.</p>
+
+</div><div class="pg-sub" data-pg="s13-soviet"><p class="crumb"><a href="#s13">Испытания XX века</a></p><h3 id="s13-soviet">Оторванные от России</h3>
+<p>После 1917 года приток русских иноков и пожертвований прекратился. Греческие власти почти не допускали на Афон монахов из СССР, опасаясь политического влияния. Численность братии Пантелеимонова монастыря стремительно сокращалась: около 50 монахов в 1959 году (младшему 54 года), 35 в 1961-м, 32 в 1963-м, 19 в 1972-м. Монастырь пережил тяжёлые пожары 1962 и 1968 годов.</p>
+<p>В феврале 1966 года Патриарх Алексий I обратился к королю Греции с просьбой пропустить русских иноков. Из восемнадцати кандидатов визы получили пятеро, а братию фактически пополнили трое. Закон Греции № 124 от 14 февраля 1969 года расширил полномочия властей Святой Горы. На 800-летие русского монастыря в августе 1969 года визы получили лишь пять паломников из пятнадцати, митрополиту Никодиму во въезде отказали.</p>
+
+</div><div class="pg-sub" data-pg="s13-silouan"><p class="crumb"><a href="#s13">Испытания XX века</a></p><h3 id="s13-silouan">Преподобный Силуан Афонский</h3>
+<p>Самый известный русский святогорец XX века — прп. Силуан (в миру Семён Иванович Антонов). Он родился в 1866 году в Тамбовской губернии, осенью 1892 года пришёл в Пантелеимонов монастырь, в 1896 году принял мантию, в 1911 году схиму и скончался 24 сентября 1938 года. Его ученик архимандрит Софроний (Сахаров) написал книгу «Старец Силуан», переведённую на многие языки. Константинопольский Патриархат прославил Силуана в 1987 году, Русская Церковь внесла его имя в месяцеслов в 1992 году.</p>
+<div class="src"><h4>Источники</h4><ol>
+<li>Алфеев И., митр. Священная тайна Церкви: Введение в историю и проблематику имяславских споров. Гл. VI «Афонская смута»; гл. X. <a href="https://azbyka.ru/otechnik/Ilarion_Alfeev/svjashennaja-tajna-tserkvi/6">азбука.ру (гл. VI)</a>, <a href="https://azbyka.ru/otechnik/Ilarion_Alfeev/svjashennaja-tajna-tserkvi/10_2">гл. X</a>.</li>
+<li>Святая Гора и 100 афонских старцев. Афон в XX веке. <a href="https://azbyka.ru/otechnik/Zhitija_svjatykh/svjataja-gora-i-100-afonskih-startsev/2">азбука.ру</a>.</li>
+<li>Athos, Mount // Encyclopædia Britannica, 1922. <a href="https://en.wikisource.org/wiki/1922_Encyclop%C3%A6dia_Britannica/Athos,_Mount">wikisource.org</a>.</li>
+<li>[Русский Свято-Пантелеимонов монастырь в 1950–1970-е гг.] // ОВЦС МП. <a href="https://mospat.ru/ru/authors-analytics/92319/pdf">mospat.ru</a>.</li>
+<li>Почему Николай II не включил Афон в состав России // Рамблер. <a href="https://weekend.rambler.ru/read/41421640-pochemu-nikolay-ii-ne-vklyuchil-afon-v-sostav-rossii">rambler.ru</a> (популярный источник, цифры 1914 г.).</li>
+<li>Преподобный Силуан Афонский // Азбука веры. <a href="https://azbyka.ru/days/sv-siluan-afonskij">азбука.ру</a>; Silouan the Athonite // Wikipedia. <a href="https://en.wikipedia.org/wiki/Silouan_the_Athonite">en.wikipedia.org</a>.</li>
+</ol></div>
+</div></section>
+
+<section id="s14"><div class="pg-intro" data-pg="s14">
+<h2>Современность</h2>
+<p>С 1970-х годов, когда Греция постепенно ослабила ограничения, русское монашество на Афоне начало возрождаться. Сегодня Пантелеимонов монастырь вновь полон братии и паломников, его корпуса восстановлены после пожаров, а связи Святой Горы с Россией живут в общих праздниках, принесении святынь и паломничестве.</p>
+
+</div><div class="pg-sub" data-pg="s14-revival"><p class="crumb"><a href="#s14">Современность</a></p><h3 id="s14-revival">Возрождение Пантелеимонова монастыря</h3>
+<p>С 1970-х годов братия стала пополняться иноками из СССР, а затем из России, Украины и Белоруссии. Многолетним игуменом обители был схиархимандрит Иеремия (Алёхин), который принимал Патриарха Кирилла в 2013 году и Патриарха вместе с президентом России в 2016 году. Обгоревшие корпуса и храмы восстановлены; по словам В. В. Путина, в 2016 году он увидел «невероятные перемены» по сравнению с 2005 годом. Восстанавливается и Старый Руссик.</p>
+
+</div><div class="pg-sub" data-pg="s14-relics"><p class="crumb"><a href="#s14">Современность</a></p><h3 id="s14-relics">Святыни в пути</h3>
+<p>Принесение святынь стало новой формой связи Афона с Россией. Пояс Пресвятой Богородицы (2011), Дары волхвов (2014), мощи прп. Силуана (2016) собрали в России миллионы верующих. Подробнее — в разделе <a href="#s11-modern">«Святыни Афона в современной России»</a>.</p>
+
+</div><div class="pg-sub" data-pg="s14-today"><p class="crumb"><a href="#s14">Современность</a></p><h3 id="s14-today">Афон и Россия сегодня</h3>
+<p>В 2016 году на Афон ежегодно приезжало больше 11 тысяч паломников из России. С 2025 года Святая Гора ввела новые ограничения на число паломников, принимаемых монастырями, скитами и келлиями, чтобы сохранить монашеский уклад; они касаются паломников из всех стран. Русские иноки продолжают подвизаться в Пантелеимоновом монастыре и на его подворьях, а научное изучение тысячелетней истории продолжает многотомная серия «Русский Афон XIX–XX веков» и публикации афонских актов.</p>
+<div class="src"><h4>Источники</h4><ol>
+<li>President Putin and Patriarch Kirill on Mount Athos // ОВЦС МП. <a href="https://mospat.ru/en/news/49462/">mospat.ru</a>.</li>
+<li>Речи В. В. Путина на Афоне. <a href="https://orthochristian.com/93792.html">orthochristian.com</a>.</li>
+<li>Mt. Athos introduces new restrictions on pilgrim numbers starting 2025. <a href="https://orthochristian.com/165960.html">orthochristian.com</a>.</li>
+<li>What happened on Mount Athos in 1910–1971. <a href="https://catalog.obitel-minsk.com/blog/2019/05/what-happened-on-mount-athos-in-1910-1971">obitel-minsk.com</a>.</li>
+</ol></div>
+</div></section>
+
+<section id="s15"><div class="pg-intro" data-pg="s15">
+<h2>Документы</h2>
+<p>Главные документы русско-афонских связей с указанием мест хранения и изданий. Тексты большинства из них доступны по ссылкам в разделе <a href="#s16">«Источники и литература»</a>.</p>
+
+</div><div class="pg-sub" data-pg="s15-byz"><p class="crumb"><a href="#s15">Документы</a></p><h3 id="s15-byz">Византийские акты XI–XIV веков</h3>
+<div class="doc"><span class="dh">Акт Великой Лавры, февраль 1016 г.</span>22 подписи афонских игуменов, среди них Герасим, игумен обители «Роса». Архив Великой Лавры; Actes de Lavra, t. I (Archives de l’Athos, Paris, 1970).<span class="meta">Древнейшее свидетельство о русском монастыре на Афоне.</span></div>
+<div class="doc"><span class="dh">Акт о межевании, апрель 1018 г.</span>Подпись Леонтия, игумена монастыря Фессалоникийца (св. Пантелеимона). Публикация: Метафраст. 2020. № 1 (3).</div>
+<div class="doc"><span class="dh">Купчая игумена Ксилурга Феодула, 1030 г.</span>Покупка кельи за 22 номисмы, подписи прота и 11 монахов. Первое прямое упоминание Ксилурга.</div>
+<div class="doc"><span class="dh">Опись имущества Ксилурга, 14 декабря 1142 г.</span>Составлена при назначении игумена Христофора, перечисляет русские книги. Публикация с переводом: Метафраст. 2020. № 1 (3).</div>
+<div class="doc"><span class="dh">Акт прота Иоанна, 1169 г.</span>Передача монастыря Фессалоникийца игумену Лаврентию и русской братии. Публикация: Метафраст. 2020. № 1 (3); перевод М. В. Бибикова: Byzantinorossica. Т. 3. М., 2018.</div>
+<div class="doc"><span class="dh">Хрисовулы и простагмы о Русике: 1311, 1353, 1406 гг.</span>Андроник II, Иоанн V, Мануил II подтверждают права русского монастыря. Архив Пантелеимонова монастыря (всего 23 греческих и 15 сербских актов 1030–1430 гг.).</div>
+<div class="doc"><span class="dh">Хрисовул царя Иоанна Александра Зографу, 1342 г.</span>Перечисляет народы Святой Горы: «греци, болгаре, потом же сербе, русси, ивере».</div>
+
+</div><div class="pg-sub" data-pg="s15-moscow"><p class="crumb"><a href="#s15">Документы</a></p><h3 id="s15-moscow">Московские грамоты XVI–XVII веков</h3>
+<div class="doc"><span class="dh">Жалованная грамота Ивана IV Хиландару на московское подворье, март 1556 г.</span>Оригинал утрачен; сохранилась подтвердительная грамота 1571 г. Сведения — Посольская книга 1517–1571 гг. (РГАДА).</div>
+<div class="doc"><span class="dh">Указная грамота Ивана IV, июль 1556 г.</span>Беспошлинный проезд хиландарских монахов со сбором милостыни. Сохранился подлинник.</div>
+<div class="doc"><span class="dh">Грамота царя Феодора Иоанновича Хиландару, сентябрь 1586 г.</span>Подтверждение двора в Китай-городе у Богоявленского монастыря «в вечный поминок», с золотой печатью.</div>
+<div class="doc"><span class="dh">Жалованные грамоты Пантелеимонову монастырю: 1591, 1626, 1660 гг.</span>Право приезда за милостыней «в четвертой или в пятой год», кормовые деньги. Подлинники хранятся на Афоне; обзор: Н. П. Чесноков, Каптеревские чтения, вып. 15 (2017).</div>
+<div class="doc"><span class="dh">Грамоты Ватопеду (1626, 1688), Филофею (1641), Ивирону (1669)</span>Сроки приезда за милостыней от четырёх до восьми лет. Там же.</div>
+<div class="doc"><span class="dh">Послание афонских игуменов царю Алексею Михайловичу, 1667 г.</span>РГАДА, ф. 52, оп. 2, № 622. Публикация: Богословский вестник. 2010. № 10.</div>
+
+</div><div class="pg-sub" data-pg="s15-modern"><p class="crumb"><a href="#s15">Документы</a></p><h3 id="s15-modern">Документы XIX–XX веков</h3>
+<div class="doc"><span class="dh">Снимок «Великий князь Алексей Александрович среди духовников монастыря Святого Пантелеимона на Афоне. 1867 г. июня 16»</span>Опубликован на портале Росархива «Россия и Афон» (afon.rusarchives.ru).</div>
+<div class="doc"><span class="dh">Определение Святейшего Синода № 7644 от 27 августа 1913 г.</span>О мерах в отношении афонских имяславцев.</div>
+<div class="doc"><span class="dh">Грамота Вселенского Патриарха Германа V, 11 декабря 1913 г.</span>Запрет на возвращение высланных иноков на Святую Гору.</div>
+<div class="doc"><span class="dh">Закон Греции № 124 от 14 февраля 1969 г.</span>Расширение полномочий МИД Греции и губернатора Святой Горы.</div>
+<div class="note"><b>Где искать подлинники.</b> Грамоты русских государей хранятся в архивах афонских монастырей и в РГАДА (фонд 52 «Сношения России с Грецией», Посольские книги). Документы XIX–XX веков собраны в многотомной серии «Русский Афон XIX–XX веков» и на портале Росархива «Россия и Афон».</div>
+</div></section>
+
+<section id="s16" data-pg="s16">
+<h2>Источники и литература</h2>
+<p>Основные издания и публикации, на которых основан сайт.</p>
+<h4>Публикации документов и исследования</h4>
+<ul class="list">
+<li>Зубов Д. В. Русский Афон XIX–XX вв. Т. 4: История Русского Свято-Пантелеимонова монастыря на Афоне с древнейших времён до 1735 года. <a href="https://azbyka.ru/otechnik/Istorija_Tserkvi/russkij-afon-19-20-vekov-istorija-russkogo-svjato-panteleimonova-monastyrja-na-afone-s-drevnejshih-vremen-do-1735-goda-tom-4/3">азбука.ру</a>.</li>
+<li>Зубов Д. В., Пирогов Е. А., Кузенков П. В. Афонские акты XI–XII вв. по истории русского монашества на Святой Горе // Метафраст. 2020. № 1 (3). С. 13–59. DOI 10.31802/METAFRAST.2020.3.1.001. <a href="https://publishing.mpda.ru/index.php/metaphrast/article/download/184/490">PDF</a>.</li>
+<li>Byzantinorossica: Свод византийских свидетельств о Руси. Т. 3. М., 2018. <a href="https://azbyka.ru/otechnik/books/file/26664-BYZANТINOROSSICA-Свод-византийских-свидетельств-о-Руси-Том-3.pdf">PDF</a>.</li>
+<li>Добычина А. С. Грамоты Ивана IV Хиландарскому и Рильскому монастырям. 2020. <a href="https://inslav.ru/sites/default/files/2020_materialy_gramoty_ivana_groznogo.pdf">PDF</a>.</li>
+<li>Чесноков Н. П. Подлинные жалованные грамоты русских государей на Афоне // Каптеревские чтения. Вып. 15. 2017. <a href="https://kapterev.csu.ru/data/kapterev_15_06.pdf">PDF</a>.</li>
+<li>Чеснокова Н. П. [О жалованных грамотах греческим иерархам] // Каптеревские чтения. Вып. 17. <a href="https://kapterev.csu.ru/data/kapterev_17_07.pdf">PDF</a>.</li>
+<li>Послание афонских игуменов к царю Алексею Михайловичу (1667) // Богословский вестник. 2010. № 10. <a href="https://publishing.mpda.ru/index.php/theological-herald/article/download/993/875/1212">PDF</a>.</li>
+<li>Муравьёв А. Н. Сношения России с Востоком по делам церковным. <a href="https://azbyka.ru/otechnik/Andrej_Muravev/snoshenija-rossii-s-vostokom-po-delam-tserkovnym/4">азбука.ру</a>.</li>
+<li>Августин (Никитин), архим. Афон и Русская Православная Церковь. <a href="https://azbyka.ru/otechnik/Avgustin_Nikitin/afon-i-russkaja-pravoslavnaja-tserkov/">азбука.ру</a>.</li>
+<li>Фонкич Б. Л. // Палестинский сборник. 1971. Вып. 23 (86). <a href="https://www.orientalstudies.ru/rus/images/pdf/journals/PPS_23_86_1971_03_fonkich.pdf">PDF</a>.</li>
+<li>История Русского Православного Зарубежья. Т. I, кн. 1. <a href="https://www.azbyka.ru/otechnik/Istorija_Tserkvi/istorija-russkogo-pravoslavnogo-zarubezhja-tom-i-russkoe-pravoslavnoe-zarubezhe-do-1917-g-kniga-1-russkoe-pravoslavnoe-prisutstvie-na-hristianskom-vostoke-10-nach-20-v/2_12">азбука.ру</a>.</li>
+<li>Шкаровский М. В. Русские обители Афона и Элладская Церковь в XX веке. <a href="https://azbyka.ru/otechnik/Istorija_Tserkvi/russkie-obiteli-afona-i-elladskaja-tserkov-v-20-veke/3">азбука.ру</a>.</li>
+<li>Алфеев И., митр. Священная тайна Церкви. <a href="https://azbyka.ru/otechnik/Ilarion_Alfeev/svjashennaja-tajna-tserkvi/6">азбука.ру</a>.</li>
+<li>Арсений (Стадницкий), еп. В стране священных воспоминаний. <a href="https://azbyka.ru/otechnik/Arsenij_Stadnickij/v-strane-svjashhennyh-vospominanij/13">азбука.ру</a>.</li>
+<li>Талалай М. Г., Фетисенко О. Л. // Русско-Византийский вестник. 2024. № 1 (16). <a href="https://scientific-journals-spbda.ru/f/12-talalaj_fetisenko_rvv-1-2024.pdf">PDF</a>.</li>
+<li>Святая Гора и 100 афонских старцев. <a href="https://azbyka.ru/otechnik/Zhitija_svjatykh/svjataja-gora-i-100-afonskih-startsev/2">азбука.ру</a>.</li>
+</ul>
+<h4>Энциклопедии и справочники</h4>
+<ul class="list">
+<li>Большая российская энциклопедия: <a href="https://bigenc.ru/c/novyi-afon-03d1f7">Новый Афон</a>; <a href="https://bigenc.ru/c/paisii-velichkovskii-d46d9e">Паисий Величковский</a>.</li>
+<li>Азбука паломника: <a href="https://azbyka.ru/palomnik/Пантелеимонов_монастырь_(Афон)">Пантелеимонов монастырь</a>. Азбука веры: <a href="https://azbyka.ru/days/sv-siluan-afonskij">прп. Силуан Афонский</a>, <a href="https://azbyka.ru/days/ikona-skoroposlushnica">икона «Скоропослушница»</a>, <a href="https://azbyka.ru/otechnik/Spravochniki/moja-tserkov/263">Иверская икона</a>.</li>
+<li>Encyclopædia Britannica (1922): <a href="https://en.wikisource.org/wiki/1922_Encyclop%C3%A6dia_Britannica/Athos,_Mount">Athos, Mount</a>.</li>
+</ul>
+<h4>Официальные сообщения и пресса</h4>
+<ul class="list">
+<li>ОВЦС МП: <a href="https://mospat.ru/en/news/52591">визит 2013 г.</a>; <a href="https://mospat.ru/en/news/49462/">визит 28 мая 2016 г.</a>; <a href="https://mospat.ru/ru/news/49847/pdf">«Русь и Афон», 2016</a>; <a href="https://mospat.ru/ru/authors-analytics/92319/pdf">Пантелеимонов монастырь в 1950–1970-е гг.</a></li>
+<li><a href="https://pravoslavie.ru/50086.html">Православие.ру</a>, <a href="https://rg.ru/2014/01/09/dar.html">Российская газета</a>, <a href="https://lenta.ru/articles/2016/05/28/putin_athos/">Лента.ру</a>, <a href="https://ria.ru/20160316/1390864553.html">РИА Новости</a>, <a href="https://synod.com/synod/eng2016/20160930_enathosmoscow.html">Синод РПЦЗ</a>, <a href="https://orthochristian.com/93792.html">OrthoChristian</a>.</li>
+<li>Портал Росархива «Россия и Афон»: <a href="https://afon.rusarchives.ru/dokumenty/velikiy-knyaz-aleksey-aleksandrovich-sredi-duhovnikov-monastyrya-svyatogo-panteleimona-na">afon.rusarchives.ru</a>.</li>
+</ul>
+<p class="ornament">✠ ✠ ✠</p>
+</section>
+
+</main>
+</div>
+<footer><p>Неофициальный исторически-информационный сайт о связях России и Святой Горы Афон. Все факты сопровождаются ссылками на источники.</p><p><a href="#" class="totop">Наверх ↑</a></p></footer>
+<script>
+(function(){
+ // keep the section when switching language
+ document.querySelectorAll('.langs a').forEach(a=>a.addEventListener('click',e=>{if(location.hash){e.preventDefault();location.href=a.getAttribute('href')+location.hash}}));
+ // sidebar: open on desktop, close on mobile after choosing
+ const d=document.querySelector('nav.side details');
+ const mq=matchMedia('(min-width:961px)');const set=()=>{if(mq.matches)d.open=true};set();mq.addEventListener('change',set);
+ d.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{if(!mq.matches)d.open=false}));
+ // paged reading: show one rubric at a time, routed by #hash
+ const pages=[...document.querySelectorAll('main [data-pg]')];if(!pages.length)return;
+ document.documentElement.classList.add('paged');
+ const main=document.querySelector('main'),lay=document.querySelector('.layout');
+ const title=pg=>{const h=pg.querySelector('h2,h3');return h?h.textContent.trim():''};
+ const pager=document.createElement('nav');pager.className='pager';main.appendChild(pager);
+ const top=document.createElement('div');top.className='pager-top';main.prepend(top);
+ const links=[...d.querySelectorAll('a')];
+ const lab=main.dataset;
+ function show(id,jump){
+  let el=id&&document.getElementById(id);let pg=el&&el.closest('[data-pg]');
+  if(!pg&&el&&el.matches('section'))pg=el.querySelector('[data-pg]');
+  if(!pg){pg=pages[0];el=null}
+  pages.forEach(p=>p.classList.toggle('cur',p===pg));
+  const i=pages.indexOf(pg),pr=pages[i-1],nx=pages[i+1];
+  const a=(p,c,l)=>p?`<a class="${c}" href="#${p.dataset.pg}"><small>${l}</small>${title(p)}</a>`:'';
+  pager.innerHTML=a(pr,'pv','← '+lab.prev)+a(nx,'nx',lab.next+' →');
+  top.innerHTML=`<span>${i+1} / ${pages.length}</span><span>${pr?`<a href="#${pr.dataset.pg}">← ${lab.prev}</a>`:''}${pr&&nx?' · ':''}${nx?`<a href="#${nx.dataset.pg}">${lab.next} →</a>`:''}</span>`;
+  // sidebar state
+  const pid=pg.dataset.pg,sid=pid.split('-')[0];
+  links.forEach(l=>{const h=l.getAttribute('href').slice(1);l.classList.toggle('on',h===pid||h===sid||(el&&h===el.id));l.parentElement.classList.toggle('open',h===sid)});
+  document.title=document.title.split(' · ').pop();if(i>0)document.title=title(pg)+' · '+document.title;
+  if(!jump)return;
+  const head=!el||el===pg||el.matches('section')||el===pg.querySelector('h2,h3');
+  if(head){if(jump==='nav'||scrollY>lay.offsetTop)window.scrollTo({top:lay.offsetTop,behavior:'instant'})}
+  else el.scrollIntoView({behavior:'instant'});
+ }
+ show(location.hash.slice(1),location.hash?'nav':false);
+ addEventListener('hashchange',()=>show(location.hash.slice(1),'nav'));
+ document.querySelectorAll('a.totop').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();scrollTo(0,0)}));
+ // feedback form
+ const f=document.querySelector('form.fb');if(!f)return;const st=f.querySelector('.fb-status');
+ f.addEventListener('submit',async e=>{e.preventDefault();
+  if(!f.getAttribute('action')){st.textContent=f.dataset.off;return}
+  if(f.querySelector('.hp input').value)return;
+  try{const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
+   if(r.ok){f.reset();st.textContent=f.dataset.ok}else st.textContent=f.dataset.err}catch(_){st.textContent=f.dataset.err}});
+})();
+
+(function(){const box=document.querySelector('.search input'),out=document.querySelector('.hits');if(!box)return;
+ const pages=[...document.querySelectorAll('main [data-pg]')].map(p=>({id:p.dataset.pg,t:(p.querySelector('h2,h3')||{}).textContent||'',x:p.textContent.replace(/\s+/g,' ')}));
+ box.addEventListener('input',()=>{const q=box.value.trim().toLowerCase();out.innerHTML='';if(q.length<3)return;
+  let n=0;for(const p of pages){const i=p.x.toLowerCase().indexOf(q);if(i<0)continue;
+   const s=p.x.slice(Math.max(0,i-50),i+q.length+70);
+   const li=document.createElement('li');li.innerHTML=`<a href="#${p.id}"><b></b><small></small></a>`;li.querySelector('b').textContent=p.t;li.querySelector('small').textContent='…'+s+'…';out.appendChild(li);if(++n>=12)break}
+  if(!n)out.innerHTML='<li>Ничего не найдено</li>'});
+ out.addEventListener('click',e=>{if(e.target.closest('a')){box.value='';out.innerHTML=''}});
+})();
+</script>
+</body>
+</html>
