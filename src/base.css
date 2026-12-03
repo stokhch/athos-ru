@@ -30,6 +30,7 @@ p{margin:0 0 15px;max-width:68ch}
 .hero .arms{display:flex;gap:22px;align-items:flex-end;margin:0 0 22px}
 .hero .arms figure{margin:0;text-align:center}
 .hero .arms img{display:block;height:clamp(70px,8vw,100px);width:auto;margin:0 auto 6px;filter:drop-shadow(0 2px 6px #0006)}
+.hero .arms img.flag{height:clamp(56px,6.4vw,80px);margin-bottom:16px;box-shadow:0 0 0 1px #0004}
 .hero .arms figcaption{font-size:13px;color:#e8c36a}
 .hero .mark{font-size:15px;color:#e8c36a;margin:0 0 14px}
 .hero h1{font:400 clamp(40px,5.6vw,80px)/1.02 "Ruslan Display",Prata,serif;color:#fff}
