@@ -74,7 +74,7 @@ def page():
 </head>
 <body>
 <header class="hero"><div class="hero-in">
-<div class="txt"><div class="arms"><figure><img src="coa-russia.svg" width="91" height="100" alt="Герб Российской Федерации"><figcaption>Россия</figcaption></figure><figure><img src="emblem-athos.svg" width="95" height="100" alt="Двуглавый орёл, эмблема Святой Горы Афон"><figcaption>Святая Гора</figcaption></figure></div><p class="mark">✠ Исторически-информационный сайт · документы и источники</p>
+<div class="txt"><div class="arms"><figure><img src="coa-russia.svg" width="91" height="100" alt="Герб Российской Федерации"><figcaption>Россия</figcaption></figure><figure><img src="emblem-athos.svg" width="100" height="100" alt="Двуглавый орёл, эмблема Святой Горы Афон"><figcaption>Святая Гора</figcaption></figure></div><p class="mark">✠ Исторически-информационный сайт · документы и источники</p>
 <h1>Россия <span>и Святая Гора</span></h1>
 <p class="sub">{L["sub"]}</p><p class="loc">Тысяча лет: от акта 1016 года до наших дней</p></div>
 {hero_map}
