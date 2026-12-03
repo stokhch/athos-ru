@@ -38,15 +38,15 @@ function dot(P,lat,lon,r,cls){const [x,y]=P(lon,lat);return `<circle cx="${x}" c
 // ---------- Route map ----------
 const C={spb:[59.94,30.31],msk:[55.75,37.62],kyiv:[50.45,30.52],ode:[46.48,30.73],cpl:[41.01,28.98],sal:[40.64,22.94],ath:[40.237,24.202],na:[43.088,40.82]};
 const medieval=[C.kyiv,[48.2,33.6],[46.6,32.3],[45.6,30.6],[43.6,28.9],[41.25,29.1],C.cpl,[40.45,26.9],[40.2,26.35],[40.05,25.4],C.ath];
-const steam=[C.msk,[52.6,34.6],[49.0,31.6],C.ode,[44.6,30.4],[42.4,29.5],[41.25,29.1],C.cpl,[40.45,26.9],[40.2,26.35],[40.05,25.4],C.ath];
+const steam=[C.msk,[51.2,38.9],[47.3,39.9],[44.72,37.77],[43.4,34.2],[42.2,30.4],[41.25,29.1],C.cpl,[40.45,26.9],[40.2,26.35],[40.05,25.4],C.ath];
 function routeMap(file,Wpx,dark){const b=dark?{w:18.5,e:44,s:39.4,n:56.6}:{w:20.5,e:43.5,s:37.6,n:61.2};const {W,H,p}=proj(b,Wpx);const L=load('land-50m.json');
  let s=`<svg ${dark?'class="map" ':'class="r" '}viewBox="0 0 ${W} ${H}" role="img" aria-label="Карта путей из России на Афон"><path class="grat" d="${grat(b,p,5)}"/><path class="land" d="${landPath(L,b,p)}"/>`;
- s+=`<path class="route2" d="${curve(p,medieval)}"/><path class="route" d="${curve(p,steam)}"/>`;
+ s+=`<path class="route" d="${curve(p,steam)}"/>`;
  if(!dark){s+=`<path class="route2" d="${line(p,[C.msk,C.spb])}"/><path class="route2" d="${curve(p,[C.ath,[40.05,25.4],[40.2,26.35],[40.45,26.9],C.cpl,[41.25,29.1],[41.9,33],[42.4,37.5],C.na])}"/>`}
  s+=lab(p,43.4,34.3,'Чёрное море',0,0,'sea','middle')+lab(p,39.2,24.6,'Эгейское',0,0,'sea','middle');
- const pts=dark?[[C.msk,'Москва',10,4,'start'],[C.kyiv,'Киев',-10,4,'end'],[C.ode,'Одесса',10,4,'start'],[C.cpl,'Константинополь',10,16,'start'],[C.ath,'Афон',-12,6,'end']]
-  :[[C.msk,'Москва',-12,6,'end'],[C.spb,'Санкт-Петербург',12,6,'start'],[C.kyiv,'Киев',-12,6,'end'],[C.ode,'Одесса',12,6,'start'],[C.cpl,'Константинополь',10,26,'start'],[C.sal,'Салоники',-10,4,'end'],[C.ath,'Афон',-6,-14,'middle'],[C.na,'Новый Афон',-12,-12,'end']];
+ const pts=dark?[[C.msk,'Москва',10,4,'start'],[C.cpl,'Константинополь',10,16,'start'],[C.ath,'Афон',-12,6,'end']]
+  :[[C.msk,'Москва',-12,6,'end'],[C.spb,'Санкт-Петербург',12,6,'start'],[C.cpl,'Константинополь',10,26,'start'],[C.sal,'Салоники',-10,4,'end'],[C.ath,'Афон',-6,-14,'middle'],[C.na,'Новый Афон',-12,-12,'end']];
  for(const q of pts){const big=q[0]===C.ath;s+=dot(p,q[0][0],q[0][1],big?(dark?8:11):(dark?5.5:8),big?(dark?'big':'ru'):'')+lab(p,q[0][0],q[0][1],q[1],q[2],q[3],big&&!dark?'ru':'',q[4])}
- if(dark){s+=lab(p,48.6,33.9,'XI–XV вв.',0,0,'yr','start')+lab(p,51.6,35.8,'XIX в.',0,0,'yr','start')}
+ if(dark){s+=lab(p,50.5,36.6,'XIX в.',0,0,'yr','end')}
  s+='</svg>';fs.writeFileSync(path.join(OUT,file),s);console.log(file,W,H,s.length)}
 routeMap('route.svg',900,false);routeMap('hero.svg',640,true);

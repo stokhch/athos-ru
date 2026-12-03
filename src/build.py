@@ -68,13 +68,13 @@ def page():
 <title>{L["title"]}</title>
 <meta name="description" content="{html.escape(L["desc"])}">
 <meta property="og:title" content="{html.escape(L["title"])}"><meta property="og:description" content="{html.escape(L["desc"])}">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 {FONTS}
 <style>{CSS}</style>
 </head>
 <body>
 <header class="hero"><div class="hero-in">
-<div class="txt"><p class="mark">✠ Исторически-информационный сайт · документы и источники</p>
+<div class="txt"><div class="arms"><figure><img src="coa-russia.svg" width="91" height="100" alt="Герб Российской Федерации"><figcaption>Россия</figcaption></figure><figure><img src="emblem-athos.svg" width="95" height="100" alt="Двуглавый орёл, эмблема Святой Горы Афон"><figcaption>Святая Гора</figcaption></figure></div><p class="mark">✠ Исторически-информационный сайт · документы и источники</p>
 <h1>Россия <span>и Святая Гора</span></h1>
 <p class="sub">{L["sub"]}</p><p class="loc">Тысяча лет: от акта 1016 года до наших дней</p></div>
 {hero_map}
@@ -93,5 +93,5 @@ def page():
 OUT.mkdir(exist_ok=True)
 (OUT / "index.html").write_text(page(), encoding="utf-8")
 import shutil
-for f in ("favicon.svg",): shutil.copy(ROOT / f, OUT / f)
+for f in ("favicon.svg", "apple-touch-icon.png", "coa-russia.svg", "emblem-athos.svg"): shutil.copy(ROOT / f, OUT / f)
 print("built index.html")
