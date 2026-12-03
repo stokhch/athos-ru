@@ -93,5 +93,5 @@ def page():
 OUT.mkdir(exist_ok=True)
 (OUT / "index.html").write_text(page(), encoding="utf-8")
 import shutil
-for f in ("favicon.svg", "apple-touch-icon.png", "coa-russia.svg", "emblem-athos.svg", "flag-athos.svg"): shutil.copy(ROOT / f, OUT / f)
+for f in ("favicon.svg", "apple-touch-icon.png", "coa-russia.svg", "flag-athos.svg"): shutil.copy(ROOT / f, OUT / f)
 print("built index.html")
