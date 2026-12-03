@@ -5,7 +5,7 @@ ROOT = pathlib.Path(__file__).parent
 SRC, OUT = ROOT / "src", ROOT / "out"
 CSS = (ROOT / "base.css").read_text(encoding="utf-8")
 JS = (ROOT / "base.js").read_text(encoding="utf-8")
-FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Noto+Serif:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">'
+FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Prata&family=Ruslan+Display&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">'
 L = dict(title="Россия и Святая Гора Афон: тысяча лет духовных связей",
   h1="Россия и Святая Гора Афон", sub="Тысяча лет духовных связей: русские обители и иноки, государи и паломники, милостыня и дары, общие святыни и молитва",
   loc="Исторически-информационный сайт · документы и источники",
@@ -26,12 +26,14 @@ SEARCH_JS = r"""
 
 def strip(s): return html.unescape(re.sub(r"<[^>]+>", "", s)).strip()
 
+SLAV = ['а҃','в҃','г҃','д҃','є҃','ѕ҃','з҃','и҃','ѳ҃','і҃','а҃і','в҃і','г҃і','д҃і','є҃і','ѕ҃і','з҃і','и҃і']
+
 def sidebar(body):
-    out, cur = [], None
+    out, cur, n = [], None, 0
     for m in re.finditer(r'<section id="(s\d+)">\s*<h2>(.*?)</h2>|<h3 id="([^"]+)">(.*?)</h3>', body, re.S):
         if m.group(1):
             if cur is not None: out.append("</ol></li>" if cur else "</li>")
-            out.append(f'<li><a href="#{m.group(1)}">{html.escape(strip(m.group(2)))}</a>'); cur = False
+            out.append(f'<li><a href="#{m.group(1)}" data-n="{SLAV[n]}">{html.escape(strip(m.group(2)))}</a>'); cur = False; n += 1
         else:
             if cur is False: out.append("<ol>"); cur = True
             out.append(f'<li><a href="#{m.group(3)}">{html.escape(strip(m.group(4)))}</a></li>')
@@ -56,6 +58,8 @@ def paginate(body):
 
 def page():
     body = (SRC / "ru.html").read_text(encoding="utf-8")
+    for m in ("athos", "route"): body = body.replace(f"<!--MAP:{m}-->", '<div class="sc">' + (ROOT / "maps" / f"{m}.svg").read_text(encoding="utf-8") + "</div>")
+    hero_map = (ROOT / "maps" / "hero.svg").read_text(encoding="utf-8")
     return f"""<!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -63,23 +67,25 @@ def page():
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{L["title"]}</title>
 <meta name="description" content="{html.escape(L["desc"])}">
-<meta property="og:title" content="{html.escape(L["title"])}"><meta property="og:description" content="{html.escape(L["desc"])}"><meta property="og:image" content="hero.jpg">
+<meta property="og:title" content="{html.escape(L["title"])}"><meta property="og:description" content="{html.escape(L["desc"])}">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 {FONTS}
 <style>{CSS}</style>
 </head>
 <body>
-<header class="hero">
-<img src="hero.jpg" width="1600" height="695" alt="{html.escape(L["alt"])}" fetchpriority="high">
-<div class="cap"><h1>{L["h1"]}</h1><p class="sub">{L["sub"]}</p><p class="loc">{L["loc"]}</p></div>
-</header>
+<header class="hero"><div class="hero-in">
+<div class="txt"><p class="mark">✠ Исторически-информационный сайт · документы и источники</p>
+<h1>Россия <span>и Святая Гора</span></h1>
+<p class="sub">{L["sub"]}</p><p class="loc">Тысяча лет: от акта 1016 года до наших дней</p></div>
+{hero_map}
+</div></header>
 <div class="layout">
 {sidebar(body)}
 <main data-prev="{L["prev"]}" data-next="{L["next"]}">
 {paginate(body)}
 </main>
 </div>
-<footer><p>Неофициальный исторически-информационный сайт о связях России и Святой Горы Афон. Все факты сопровождаются ссылками на источники.</p><p><a href="#" class="totop">{L["top"]} ↑</a></p></footer>
+<footer><div class="seal">Россия и Афонъ</div><p>Неофициальный исторически-информационный сайт о связях России и Святой Горы Афон. Все факты сопровождаются ссылками на источники.</p><p><a href="#" class="totop">{L["top"]} ↑</a></p></footer>
 <script>{JS}{SEARCH_JS}</script>
 </body>
 </html>
@@ -87,5 +93,5 @@ def page():
 OUT.mkdir(exist_ok=True)
 (OUT / "index.html").write_text(page(), encoding="utf-8")
 import shutil
-for f in ("hero.jpg", "favicon.svg"): shutil.copy(ROOT / f, OUT / f)
+for f in ("favicon.svg",): shutil.copy(ROOT / f, OUT / f)
 print("built index.html")
