@@ -158,3 +158,9 @@ footer .seal{font:400 26px "Ruslan Display",Prata,serif;color:#f1c55a;margin:4px
  table{font-size:14.5px}
  .stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}
 }
+/* language switcher */
+.langs{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:6px;max-width:1320px;margin:0 auto;padding:14px max(4vw,16px) 0}
+.langs a{font:600 14px "PT Serif",serif;min-height:36px;padding:0 14px;display:flex;align-items:center;border:1px solid #e8c36a80;color:#fff;text-decoration:none;letter-spacing:.02em}
+.langs a:hover{border-color:#e8c36a;background:#ffffff14}
+.langs a[aria-current]{background:#c99a2e;border-color:#c99a2e;color:#1b1407}
+@media(max-width:600px){.langs{justify-content:flex-start;padding-top:10px}.langs a{min-height:40px}}

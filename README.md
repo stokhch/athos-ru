@@ -2,7 +2,7 @@
 
 Исторически-информационный сайт о тысячелетних связях России и Афона (русский язык).
 
-**Сайт:** https://stokhch.github.io/athos-ru/
+**Сайт:** https://stokhch.github.io/athos-ru/ · [Ελληνικά](https://stokhch.github.io/athos-ru/el.html) · [English](https://stokhch.github.io/athos-ru/en.html)
 
 - `index.html` — готовый сайт (GitHub Pages: ветка `main`, папка `/`).
 - `src/` — исходники: `src/src/ru.html` (текст), `build.py` (сборка: `python3 src/build.py`, результат в `src/out/`), заметки по источникам в `src/research/`.
