@@ -20,7 +20,7 @@ function dot(P,lat,lon,r,cls){const [x,y]=P(lon,lat);return `<circle cx="${x}" c
 // ---------- Athos map ----------
 {const b={w:23.86,e:24.43,s:40.12,n:40.38};const {W,H,p}=proj(b,900);const L={features:[{geometry:{type:'MultiPolygon',coordinates:JSON.parse(fs.readFileSync(path.join(OUT,'athos_coast.json')))}}]};
  const R=[ // [lat,lon,name,dx,dy,anchor,russian?]
-  [40.23694,24.20194,'Свято-Пантелеимонов монастырь',-12,4,'end',1],
+  [40.23694,24.20194,'Свято-Пантелеймонов монастырь',-12,4,'end',1],
   [40.2480,24.2185,'Старый Руссик',-12,4,'end',1],
   [40.3000,24.2415,'Ксилургу',-12,0,'end',1],
   [40.2575,24.2335,'Андреевский скит (Серай)',-12,-6,'end',1],
